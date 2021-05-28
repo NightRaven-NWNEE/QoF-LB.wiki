@@ -13,5 +13,3 @@ Module Systems
 [Skills](https://github.com/Aphion/harkdune.github.io/wiki/Skills)
 
 [Crafting](https://github.com/Aphion/harkdune.github.io/wiki/Crafting)
-
-https://github.com/Aphion/harkdune.github.io/wiki/Spells
