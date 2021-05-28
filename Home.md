@@ -2,12 +2,16 @@ Welcome to the harkdune.github.io wiki!
 
 Module Systems
 
-Races
+[Races](https://github.com/Aphion/harkdune.github.io/wiki/Races)
 
-Classes
+[Classes](https://github.com/Aphion/harkdune.github.io/wiki/Classes)
 
-Feats
+[Feats](https://github.com/Aphion/harkdune.github.io/wiki/Feats)
 
-Spells
+[Spells](https://github.com/Aphion/harkdune.github.io/wiki/Spells)
 
-Skills
+[Skills](https://github.com/Aphion/harkdune.github.io/wiki/Skills)
+
+[Crafting](https://github.com/Aphion/harkdune.github.io/wiki/Crafting)
+
+https://github.com/Aphion/harkdune.github.io/wiki/Spells
