@@ -1,4 +1,4 @@
-# Welcome to the Harkdune wiki!
+# Harkdune Wiki Sidebar
 
 </n>
 
