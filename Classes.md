@@ -1,4 +1,4 @@
-[Full Class List](https://github.com/Aphion/harkdune.github.io/wiki/Classes)
+[Full Class List](https://github.com/Aphion/harkdune.github.io/wiki/All_Classes)
 
 
 ## Class Index
