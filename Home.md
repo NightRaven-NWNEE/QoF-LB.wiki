@@ -1,6 +1,6 @@
 ## Welcome to the Harkdune wiki!
 
-### [Races](..../blob/main/All_Mod_Info/Races/RACES.md)
+### [Races](../blob/main/All_Mod_Info/Races/RACES.md)
 
 ### [Classes](https://github.com/Aphion/harkdune.github.io/wiki/Classes)
 
