@@ -5,7 +5,7 @@
 
 </n>
 
-Custom Base Classes | Custom Prestige Classes | Base Classes | Base Prestige Classes
+Custom Base Classes | Custom Prestige Classes | NWN Base Classes | NWN Prestige Classes
 --- | --- | --- | ---
 []() | [](https://github.com/Aphion/harkdune.github.io/wiki/Classes/) | [Barbarian](https://github.com/Aphion/harkdune.github.io/wiki/Classes/) | [Arcane Archer]()
 [](https://github.com/Aphion/harkdune.github.io/wiki/Classes/) | [](https://github.com/Aphion/harkdune.github.io/wiki/Classes/) | [Bard](https://github.com/Aphion/harkdune.github.io/wiki/Classes/) | [Assassin]()
