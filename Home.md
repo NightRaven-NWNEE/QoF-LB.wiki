@@ -1,6 +1,6 @@
 ## Welcome to the Harkdune wiki!
 
-### [Races](https://github.com/Aphion/harkdune.github.io/wiki/Races)
+### [Races](/ALL_MOD_INFO/Races/Races.md)
 
 ### [Classes](https://github.com/Aphion/harkdune.github.io/wiki/Classes)
 
@@ -11,3 +11,5 @@
 ### [Skills](https://github.com/Aphion/harkdune.github.io/wiki/Skills)
 
 ### [Crafting](https://github.com/Aphion/harkdune.github.io/wiki/Crafting)
+
+[Contribution guidelines for this project](docs/CONTRIBUTING.md)
