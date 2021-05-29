@@ -1,46 +1,23 @@
 [Full Class List](https://github.com/Aphion/harkdune.github.io/wiki/All_Classes)
 
-
 ## Class Index
 ---
-  ### Base Classes
-   1. [](https://github.com/Aphion/harkdune.github.io/wiki/Classes/)
-   1. [](https://github.com/Aphion/harkdune.github.io/wiki/Classes/)
-   1. [](https://github.com/Aphion/harkdune.github.io/wiki/Classes/)
-   1. [](https://github.com/Aphion/harkdune.github.io/wiki/Classes/)
-   1. [](https://github.com/Aphion/harkdune.github.io/wiki/Classes/)
-   1. [](https://github.com/Aphion/harkdune.github.io/wiki/Classes/)
-   1. [](https://github.com/Aphion/harkdune.github.io/wiki/Classes/)
-   1. [](https://github.com/Aphion/harkdune.github.io/wiki/Classes/)  
-  
-  ### Base Prestige Classes
-   1. [](https://github.com/Aphion/harkdune.github.io/wiki/Classes/)
-   1. [](https://github.com/Aphion/harkdune.github.io/wiki/Classes/)
-   1. [](https://github.com/Aphion/harkdune.github.io/wiki/Classes/)
-   1. [](https://github.com/Aphion/harkdune.github.io/wiki/Classes/)
-   1. [](https://github.com/Aphion/harkdune.github.io/wiki/Classes/)
-   1. [](https://github.com/Aphion/harkdune.github.io/wiki/Classes/)
-   1. [](https://github.com/Aphion/harkdune.github.io/wiki/Classes/)
-   1. [](https://github.com/Aphion/harkdune.github.io/wiki/Classes/)  
-  
-  ### Custom Base Classes
-   1. [](https://github.com/Aphion/harkdune.github.io/wiki/Classes/)
-   1. [](https://github.com/Aphion/harkdune.github.io/wiki/Classes/)
-   1. [](https://github.com/Aphion/harkdune.github.io/wiki/Classes/)
-   1. [](https://github.com/Aphion/harkdune.github.io/wiki/Classes/)
-   1. [](https://github.com/Aphion/harkdune.github.io/wiki/Classes/)
-   1. [](https://github.com/Aphion/harkdune.github.io/wiki/Classes/)
-   1. [](https://github.com/Aphion/harkdune.github.io/wiki/Classes/)
-   1. [](https://github.com/Aphion/harkdune.github.io/wiki/Classes/)  
-  
-  ### Custom Prestige Classes
-   1. [](https://github.com/Aphion/harkdune.github.io/wiki/Classes/)
-   1. [](https://github.com/Aphion/harkdune.github.io/wiki/Classes/)
-   1. [](https://github.com/Aphion/harkdune.github.io/wiki/Classes/)
-   1. [](https://github.com/Aphion/harkdune.github.io/wiki/Classes/)
-   1. [](https://github.com/Aphion/harkdune.github.io/wiki/Classes/)
-   1. [](https://github.com/Aphion/harkdune.github.io/wiki/Classes/)
-   1. [](https://github.com/Aphion/harkdune.github.io/wiki/Classes/)
-   1. [](https://github.com/Aphion/harkdune.github.io/wiki/Classes/)
 
 </n>
+
+Custom Base Classes | Custom Prestige Classes | Base Classes | Base Prestige Classes
+--- | --- | --- | ---
+[]() | [](https://github.com/Aphion/harkdune.github.io/wiki/Classes/) | [Barbarian](https://github.com/Aphion/harkdune.github.io/wiki/Classes/) | [Arcane Archer]()
+[](https://github.com/Aphion/harkdune.github.io/wiki/Classes/) | [](https://github.com/Aphion/harkdune.github.io/wiki/Classes/) | [Bard](https://github.com/Aphion/harkdune.github.io/wiki/Classes/) | [Assassin]()
+[]() | [](https://github.com/Aphion/harkdune.github.io/wiki/Classes/) | [Cleric](https://github.com/Aphion/harkdune.github.io/wiki/Classes/) | [Blackguard]()
+[]() | [](https://github.com/Aphion/harkdune.github.io/wiki/Classes/) | [Druid](https://github.com/Aphion/harkdune.github.io/wiki/Classes/) | [Champion of Torm]()
+[](https://github.com/Aphion/harkdune.github.io/wiki/Classes/) | [](https://github.com/Aphion/harkdune.github.io/wiki/Classes/) | [Fighter](https://github.com/Aphion/harkdune.github.io/wiki/Classes/) | [Dragon Disciple]()
+[](https://github.com/Aphion/harkdune.github.io/wiki/Classes/) | [](https://github.com/Aphion/harkdune.github.io/wiki/Classes/) | [Monk](https://github.com/Aphion/harkdune.github.io/wiki/Classes/) | [Dwarven Defender]()
+[](https://github.com/Aphion/harkdune.github.io/wiki/Classes/) | [](https://github.com/Aphion/harkdune.github.io/wiki/Classes/) | [Paladin](https://github.com/Aphion/harkdune.github.io/wiki/Classes/) | [Eye of Gruumsh]()
+[](https://github.com/Aphion/harkdune.github.io/wiki/Classes/) | []() | [Ranger](https://github.com/Aphion/harkdune.github.io/wiki/Classes/) | [Harper Scout]()
+[](https://github.com/Aphion/harkdune.github.io/wiki/Classes/) | []() | [Rogue](https://github.com/Aphion/harkdune.github.io/wiki/Classes/) | [Pale Master]()
+[](https://github.com/Aphion/harkdune.github.io/wiki/Classes/) | []() | [Sorcerer](https://github.com/Aphion/harkdune.github.io/wiki/Classes/) | [Purple Dragon Knight]()
+[](https://github.com/Aphion/harkdune.github.io/wiki/Classes/) | []() | [Wizard](https://github.com/Aphion/harkdune.github.io/wiki/Classes/) | [Shadowdancer]()
+[](https://github.com/Aphion/harkdune.github.io/wiki/Classes/) | []() | []() | [Shifter]()
+[](https://github.com/Aphion/harkdune.github.io/wiki/Classes/) | []() | []() | [Shou Disciple]()
+[](https://github.com/Aphion/harkdune.github.io/wiki/Classes/) | []() | []() | [Weapon Master]()
