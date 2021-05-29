@@ -5,7 +5,7 @@
 ---
 </n>
 
-Custom Races | CEP Races | Base Races
+Custom Races | CEP Races | NWN Races
 --- | --- | ---
 [Aasimar]() | [Wemic](https://github.com/Aphion/harkdune.github.io/wiki/Races/) | [Dwarf](https://github.com/Aphion/harkdune.github.io/wiki/Races/Dwarf)
 [Chaond](https://github.com/Aphion/harkdune.github.io/wiki/Races/) | [Brownie](https://github.com/Aphion/harkdune.github.io/wiki/Races/) | [Elf](https://github.com/Aphion/harkdune.github.io/wiki/Races/Elf)
