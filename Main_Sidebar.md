@@ -1,6 +1,5 @@
 ## [Races](https://github.com/Aphion/harkdune.github.io/wiki/Races)
 ---
-
 [All Races](https://github.com/Aphion/harkdune.github.io/wiki/All_Races)
 
 Custom Races | CEP Races | Base Races
