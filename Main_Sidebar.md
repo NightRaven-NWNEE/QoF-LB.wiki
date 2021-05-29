@@ -13,17 +13,17 @@
 </n>
 
 [Feats](https://github.com/Aphion/harkdune.github.io/wiki/Feats)
-
+---
 </n>
 
 [Spells](https://github.com/Aphion/harkdune.github.io/wiki/Spells)
-
+---
 </n>
 
 [Skills](https://github.com/Aphion/harkdune.github.io/wiki/Skills)
-
+---
 </n>
 
 [Crafting](https://github.com/Aphion/harkdune.github.io/wiki/Crafting)
-
+---
 </n>
