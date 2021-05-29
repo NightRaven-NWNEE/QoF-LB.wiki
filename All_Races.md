@@ -1,6 +1,6 @@
 
-ALL RACES 
->(Inspired by NWN1, NWN2, NWN1-PRC, NWN2-PRC, and the Web) 
+## ALL RACES 
+>Inspired by NWN1-PRC, NWN2, NWN2-PRC, and the Web 
 
 </n>
 
