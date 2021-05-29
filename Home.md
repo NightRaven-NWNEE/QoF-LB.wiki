@@ -1,7 +1,5 @@
 ## Welcome to the Harkdune wiki!
 
-## Module Systems
-
 ### [Races](https://github.com/Aphion/harkdune.github.io/wiki/Races)
 
 ### [Classes](https://github.com/Aphion/harkdune.github.io/wiki/Classes)
