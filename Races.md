@@ -1,8 +1,8 @@
 [Full Race List](https://github.com/Aphion/harkdune.github.io/wiki/All_Races)
 
 ## Race Index
+> Inspired by NWN1, NWN2, NWN1-PRC, NWN2-PRC, and the Web
 ---
-
 </n>
 
 Custom Races | CEP Races | Base Races
