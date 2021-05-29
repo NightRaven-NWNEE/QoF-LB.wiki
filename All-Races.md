@@ -8,10 +8,10 @@ ALL RACES
 Aasimar are humans with celestial heritage in their bloodline. They bear the legacy of a celestial being or even a deity in their ancestry. Carrying the blood of a celestial, an aasimar is usually good-aligned and fights against evil in the world. Some have a minor physical trait suggesting their heritage, such as silver hair, golden eyes, an unnaturally intense stare, or a general aura of goodness. Those descended from a celestial minion of a Faerûnian deity often carry a birthmark in the shape of the deity's holy symbol or some other mark significant to that faith. While elves, dwarves, gnomes and halflings with celestial ancestry are reputed to exist, those crossbreeds are not true aasimar. Aasimar look human except for one distinguishing feature related to their unusual ancestor: silver hair, golden, pearly opalescent or brilliant topaz eyes, emerald, silvery or golden skin.
 
 
-Aasimar Ability Adjustments: 
+Aasimar Ability Adjustments:</n>
 +2 Wis, +2 Cha.
 
-Gender: Male or Female.
+Gender: Male or Female.</n>
 Creature Size: Medium.
 Favored Class (Paladin): A multiclass aasimar's paladin class does not count when determining whether he suffers an XP penalty for multiclassing.
 
