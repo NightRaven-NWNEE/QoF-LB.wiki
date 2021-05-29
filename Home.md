@@ -1,7 +1,7 @@
 ## Welcome to the Harkdune wiki!
 
 
-### ___[Races](https://github.com/Aphion/harkdune.github.io/wiki/Races)___
+### _[Races](https://github.com/Aphion/harkdune.github.io/wiki/Races)_
 
 ### [Classes](https://github.com/Aphion/harkdune.github.io/wiki/Classes)
 
