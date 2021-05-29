@@ -3,13 +3,11 @@
 </n>
 
 ## [Race Index](https://github.com/Aphion/harkdune.github.io/wiki/Races)
----
 [Full Race List](https://github.com/Aphion/harkdune.github.io/wiki/All_Races)
 </n>
 
 
 ## [Class Index](https://github.com/Aphion/harkdune.github.io/wiki/Classes)
----
 [Full Class List](https://github.com/Aphion/harkdune.github.io/wiki/All_Classes)
 </n>
 
