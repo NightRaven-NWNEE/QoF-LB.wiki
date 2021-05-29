@@ -1,4 +1,4 @@
-## Sidebar
+## [Home](https://github.com/Aphion/harkdune.github.io/wiki)
 
 </n>
 
