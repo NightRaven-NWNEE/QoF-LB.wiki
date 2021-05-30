@@ -1,4 +1,4 @@
-## Quadrumvirate of Fate: Living Beyond Wiki
+## Quadrumvirate of Fate: The Living Beyond Wiki
 </n>
 
 * **[Homepage](https://github.com/NightRaven-NWNEE/QoF-LB)**
