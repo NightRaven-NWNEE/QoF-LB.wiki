@@ -1,0 +1,43 @@
+## :speaking_head: Quadrumvirate of Fate: Living Beyond DISCORD & MODULE RULES: :speaking_head:
+
+
+* :eye: * It is YOUR responsibility to know the RULES! *
+* :eye: * If you see anyone breaking these rules, please PM any of the Staff. *
+* :eye: * We welcome constructive criticism but have zero tolerance for harassment. *
+* :eye: * The rules are NOT negotiable. Do not argue with the Staff. *
+* :eye: * We reserve the right to delete any messages/posts by & ban anyone who we deem to be violating the spirit of these rules. *
+* :eye: * We reserve the right to alter & make additions to these rules at any time if we deem it necessary. *
+
+
+### Breaking any of these rules, depending on the breach, may result in a BAN:
+
+* :no_entry: Disruptive behavior of any kind will not be tolerated. 
+* :no_entry: Harassment, abuse, hate speech, discriminatory speech, threats(including “made as a joke”), will not be tolerated.
+* :no_entry: Try to use the channel or forum that is specific to your needs.
+* :no_entry: Do not spam or @mention\tag people repeatedly or without need.
+* :no_entry: Keep things civil & respectful. Debates & banter are fine. Toxicity & personal insults are not. 
+* :no_entry: Do not reveal private information about any individuals.
+* :no_entry: Do not publicly accuse other users/players of misconduct -- use proper channels for reporting users/players to the Staff.
+* :no_entry: Do not post any content related to exploits, cheats, cracks, piracy or any kind of copyright breaching materials. 
+* :no_entry: Conducting any kind of economic activity for real money is strictly prohibited.
+* :no_entry: Do not advertise(repeatedly) other NWN servers, Discord servers or third party websites. 
+* :no_entry: Circumventing a ban will get you a permaban.
+* :no_entry: Blocking the Staff is grounds for an immediate permanent Ban.
+
+#### In addition to the above, these apply on Github:
+* :no_entry: Follow the [Github Terms of Service]().
+* :no_entry: Follow the [Github Community Guidelines]().
+
+#### In addition to the above, these apply on Discord:
+* :no_entry: Follow the [Discord Terms of Service](https://discordapp.com/terms).
+* :no_entry: Follow the [Discord Community Guidelines](https://discordapp.com/guidelines).
+
+:handshake: Have Fun! :handshake: 
+
+:vampire_man: :vampire_woman: :mage: :mage_woman: :elf_man: :elf_woman: :zombie_man: :zombie_woman: :genie_man: :genie_woman:
+
+### :mage: Harkdune Staff :mage_woman:
+- Ɲ𝔦𝔤𝔥𝔱Ʀ𝔞𝘷𝔢𝔫 - Lead Author / Dev, Server & Module Admin
+- Outlawz - Co-Lead Author / Dev, Module Admin
+- Kit Royal - Senior Dungeon Master / Tester
+- Punishments Wrath - Senior Dungeon Master / Tester
