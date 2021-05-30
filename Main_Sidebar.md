@@ -1,29 +1,56 @@
-## [Home](https://github.com/Aphion/harkdune.github.io/wiki)
+Welcome to the Quadrumvirate of Fate: Living Beyond Persistent World wiki!
 
 </n>
 
-[Race Index](https://github.com/Aphion/harkdune.github.io/wiki/Races)
----
-[Full Race List](https://github.com/Aphion/harkdune.github.io/wiki/All_Races)
+[Introduction]()
+
+[Story]()
+
+[Server Changes]()
 </n>
 
-[Class Index](https://github.com/Aphion/harkdune.github.io/wiki/Classes)
 ---
-[Full Class List](https://github.com/Aphion/harkdune.github.io/wiki/All_Classes)
+
 </n>
 
-[Feats](https://github.com/Aphion/harkdune.github.io/wiki/Feats)
----
+## [Race Index](https://github.com/NightRaven-NWNEE/QoF-LB/wiki/Races)
+
 </n>
 
-[Spells](https://github.com/Aphion/harkdune.github.io/wiki/Spells)
----
+[Full Race Details List](https://github.com/NightRaven-NWNEE/QoF-LB/wiki/All_Races)
 </n>
 
-[Skills](https://github.com/Aphion/harkdune.github.io/wiki/Skills)
----
+## [Class Index](https://github.com/NightRaven-NWNEE/QoF-LB/wiki/Classes)
+
 </n>
 
-[Crafting](https://github.com/Aphion/harkdune.github.io/wiki/Crafting)
----
+[Full Class Details List](https://github.com/NightRaven-NWNEE/QoF-LB/wiki/All_Classes)
+</n>
+
+## [Feat Index](https://github.com/NightRaven-NWNEE/QoF-LB/wiki/Feats)
+
+</n>
+
+[Full Feat Details List]()
+</n>
+
+## [Spell Index](https://github.com/NightRaven-NWNEE/QoF-LB/wiki/Spells)
+
+</n>
+
+[Full Spell Details List]()
+</n>
+
+## [Skill Index](https://github.com/NightRaven-NWNEE/QoF-LB/wiki/Skills)
+
+</n>
+
+[Full Skill Details List]()
+</n>
+
+## [Crafting Index](https://github.com/NightRaven-NWNEE/QoF-LB/wiki/Crafting)
+
+</n>
+
+[Full Crafting Details List]()
 </n>
