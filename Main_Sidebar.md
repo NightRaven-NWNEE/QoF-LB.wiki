@@ -1,65 +1,51 @@
-[Wiki Home](https://github.com/NightRaven-NWNEE/QoF-LB/wiki)
+**[Wiki Home](https://github.com/NightRaven-NWNEE/QoF-LB/wiki)**
 ---
 
-[Homepage](https://github.com/NightRaven-NWNEE/QoF-LB)
+* **[Homepage](https://github.com/NightRaven-NWNEE/QoF-LB)**
 
-[Rules](https://github.com/NightRaven-NWNEE/QoF-LB/wiki)
+* **[Rules](https://github.com/NightRaven-NWNEE/QoF-LB/wiki/Rules)**
 
-[Forums](https://github.com/NightRaven-NWNEE/QoF-LB/wiki)
+* **[FAQ](https://github.com/NightRaven-NWNEE/QoF-LB/wiki/FAQ)**
 
----
+* **[Forums](https://github.com/NightRaven-NWNEE/QoF-LB/discussions)**
 
-</n>
+* **[Discord Server](https://github.com/NightRaven-NWNEE/QoF-LB/wiki)**
 
-[Introduction]()
-
-[Story]()
-
-[Server Changes]()
-</n>
 
 ---
 
 </n>
 
-## [Race Index](https://github.com/NightRaven-NWNEE/QoF-LB/wiki/Races)
+* **[Introduction](https://github.com/NightRaven-NWNEE/QoF-LB/wiki/Introduction)**
+
+* **[Story](https://github.com/NightRaven-NWNEE/QoF-LB/wiki/Story)**
 
 </n>
 
-[Full Race Details List](https://github.com/NightRaven-NWNEE/QoF-LB/wiki/All_Races)
-</n>
-
-## [Class Index](https://github.com/NightRaven-NWNEE/QoF-LB/wiki/Classes)
+---
 
 </n>
 
-[Full Class Details List](https://github.com/NightRaven-NWNEE/QoF-LB/wiki/All_Classes)
+- ## [Race Index](https://github.com/NightRaven-NWNEE/QoF-LB/wiki/Races)
+  - [Full Race Details List](https://github.com/NightRaven-NWNEE/QoF-LB/wiki/All_Races)
 </n>
 
-## [Feat Index](https://github.com/NightRaven-NWNEE/QoF-LB/wiki/Feats)
-
+- ## [Class Index](https://github.com/NightRaven-NWNEE/QoF-LB/wiki/Classes)
+  - [Full Class Details List](https://github.com/NightRaven-NWNEE/QoF-LB/wiki/All_Classes)
 </n>
 
-[Full Feat Details List]()
+- ## [Feat Index](https://github.com/NightRaven-NWNEE/QoF-LB/wiki/Feats)
+  - [Full Feat Details List]()
 </n>
 
-## [Spell Index](https://github.com/NightRaven-NWNEE/QoF-LB/wiki/Spells)
-
+- ## [Spell Index](https://github.com/NightRaven-NWNEE/QoF-LB/wiki/Spells)
+  - [Full Spell Details List]()
 </n>
 
-[Full Spell Details List]()
+- ## [Skill Index](https://github.com/NightRaven-NWNEE/QoF-LB/wiki/Skills)
+  - [Full Skill Details List]()
 </n>
 
-## [Skill Index](https://github.com/NightRaven-NWNEE/QoF-LB/wiki/Skills)
-
-</n>
-
-[Full Skill Details List]()
-</n>
-
-## [Crafting Index](https://github.com/NightRaven-NWNEE/QoF-LB/wiki/Crafting)
-
-</n>
-
-[Full Crafting Details List]()
+- ## [Crafting Index](https://github.com/NightRaven-NWNEE/QoF-LB/wiki/Crafting)
+  - [Full Crafting Details List]()
 </n>
