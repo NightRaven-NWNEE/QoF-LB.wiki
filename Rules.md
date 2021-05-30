@@ -36,7 +36,7 @@
 
 :vampire_man: :vampire_woman: :mage: :mage_woman: :elf_man: :elf_woman: :zombie_man: :zombie_woman: :genie_man: :genie_woman:
 
-### :mage: Harkdune Staff :mage_woman:
+### :mage: QoF:LB Staff :mage_woman:
 - Ɲ𝔦𝔤𝔥𝔱Ʀ𝔞𝘷𝔢𝔫 - Lead Author / Dev, Server & Module Admin
 - Outlawz - Co-Lead Author / Dev, Module Admin
 - Kit Royal - Senior Dungeon Master / Tester
