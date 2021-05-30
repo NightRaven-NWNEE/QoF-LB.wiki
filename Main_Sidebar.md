@@ -1,6 +1,10 @@
-[QoF Home](https://github.com/NightRaven-NWNEE/QoF-LB)
+[QoF:LB Home](https://github.com/NightRaven-NWNEE/QoF-LB)
 
-[QoF Wiki Home](https://github.com/NightRaven-NWNEE/QoF-LB/wiki)
+[QoF:LB Wiki Home](https://github.com/NightRaven-NWNEE/QoF-LB/wiki)
+
+[QoF:LB Forums](https://github.com/NightRaven-NWNEE/QoF-LB/wiki)
+
+---
 
 </n>
 
