@@ -1,4 +1,6 @@
-Welcome to the Quadrumvirate of Fate: Living Beyond Persistent World wiki!
+[QoF Home](https://github.com/NightRaven-NWNEE/QoF-LB)
+
+[QoF Wiki Home](https://github.com/NightRaven-NWNEE/QoF-LB/wiki)
 
 </n>
 
