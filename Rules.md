@@ -1,4 +1,4 @@
-## :speaking_head: Quadrumvirate of Fate: Living Beyond DISCORD & MODULE RULES: :speaking_head:
+## :speaking_head: Quadrumvirate of Fate: Living Beyond RULES: :speaking_head:
 
 
 * :eye: * It is YOUR responsibility to know the RULES! *
