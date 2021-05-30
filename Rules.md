@@ -25,8 +25,8 @@
 * :no_entry: Blocking the Staff is grounds for an immediate permanent Ban.
 
 #### In addition to the above, these apply on Github:
-* :no_entry: Follow the [Github Terms of Service]().
-* :no_entry: Follow the [Github Community Guidelines]().
+* :no_entry: Follow the [Github Terms of Service](https://docs.github.com/en/github/site-policy/).
+* :no_entry: Follow the [Github Community Guidelines](https://docs.github.com/en/github/site-policy/github-community-guidelines).
 
 #### In addition to the above, these apply on Discord:
 * :no_entry: Follow the [Discord Terms of Service](https://discordapp.com/terms).
