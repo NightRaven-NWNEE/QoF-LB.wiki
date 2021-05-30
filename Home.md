@@ -1,28 +1,34 @@
-# Welcome to the Quadrumvirate of Fate: Living Beyond Server wiki!
+# Welcome to the Quadrumvirate of Fate: Living Beyond Persistent World wiki!
 
 </n>
 
-## [Race Index](https://github.com/Aphion/harkdune.github.io/wiki/Races)
-[Full Race List](https://github.com/Aphion/harkdune.github.io/wiki/All_Races)
+## [Race Index](https://github.com/NightRaven-NWNEE/QoF-LB/wiki/Races)
+---
+[Full Race Details List](https://github.com/NightRaven-NWNEE/QoF-LB/wiki/All_Races)
 </n>
 
 
-## [Class Index](https://github.com/Aphion/harkdune.github.io/wiki/Classes)
-[Full Class List](https://github.com/Aphion/harkdune.github.io/wiki/All_Classes)
+## [Class Index](https://github.com/NightRaven-NWNEE/QoF-LB/wiki/Classes)
+---
+[Full Class Details List](https://github.com/NightRaven-NWNEE/QoF-LB/wiki/All_Classes)
 </n>
 
-## [Feats](https://github.com/Aphion/harkdune.github.io/wiki/Feats)
-
+## [Feat Index](https://github.com/NightRaven-NWNEE/QoF-LB/wiki/Feats)
+---
+[Full Feat Details List]()
 </n>
 
-## [Spells](https://github.com/Aphion/harkdune.github.io/wiki/Spells)
-
+## [Spell Index](https://github.com/NightRaven-NWNEE/QoF-LB/wiki/Spells)
+---
+[Full Spell Details List]()
 </n>
 
-## [Skills](https://github.com/Aphion/harkdune.github.io/wiki/Skills)
-
+## [Skill Index](https://github.com/NightRaven-NWNEE/QoF-LB/wiki/Skills)
+---
+[Full Skill Details List]()
 </n>
 
-## [Crafting](https://github.com/Aphion/harkdune.github.io/wiki/Crafting)
-
+## [Crafting Index](https://github.com/NightRaven-NWNEE/QoF-LB/wiki/Crafting)
+---
+[Full Crafting Details List]()
 </n>
