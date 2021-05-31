@@ -1,6 +1,5 @@
 > ### Soul Power System (SPS)
 ---
- - All Characters start with 10 + 1(for level 1) Soul Power innately @ level 1.
  - All levels listed are your full Character Level.
 
 ---
@@ -10,6 +9,8 @@
 ```
 Level x 1.5 + 10 = Total Soul Power (Always Rounded Down)
 ```
+
+ - All Characters start with 1 x 1.5 + 10 = 11(for level 1) Soul Power innately @ level 1.
 
 - *Examples:*
   - Level 1 x 1.5 + 10 = 11
