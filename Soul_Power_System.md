@@ -6,13 +6,13 @@
      - [PlayerName] casts Aura of Healing.
    - Ascendant Text: 
      - [PlayerName] casts Ascendant Aura of Healing.
- - All Characters start with 10 Soul Power innately @ level 1.
+ - All Characters start with 10 + 1 (level 1) Soul Power innately @ level 1.
  - All levels listed are your full Character Level.
 
 
 ### *Total Innate Soul Power:*
 ```
-Level x 1.5 + 10 = Soul Power (Rounded Down)
+Level x 1.5 + 10 = Soul Power (Always Rounded Down)
 
 Level 1 x 1.5 + 10 = 11
 
