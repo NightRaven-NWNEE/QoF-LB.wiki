@@ -1,6 +1,8 @@
 ## Quadrumvirate of Fate: The Living Beyond Wiki
 </n>
 
+---
+
 * **[Homepage](https://github.com/NightRaven-NWNEE/QoF-LB)**
 
 * **[Rules](https://github.com/NightRaven-NWNEE/QoF-LB/wiki/Rules)**
@@ -23,6 +25,10 @@
 </n>
 
 ---
+
+- **[Soul Power System](https://github.com/NightRaven-NWNEE/QoF-LB/wiki/Soul_Power_System)**
+  - [Full Soul Powers Details List](https://github.com/NightRaven-NWNEE/QoF-LB/wiki/All_Soul_Powers)
+</n>
 
 </n>
 
