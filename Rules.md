@@ -20,7 +20,7 @@
 * :no_entry: Do not publicly accuse other users/players of misconduct -- use proper channels for reporting users/players to the Staff.
 * :no_entry: Do not post any content related to exploits, cheats, cracks, piracy or any kind of copyright breaching materials. 
 * :no_entry: Conducting any kind of economic activity for real money is strictly prohibited.
-* :no_entry: Do not repeatedly advertise other NWN servers, Discord servers or third party websites. 
+* :no_entry: Do not repeatedly spam or advertise other NWN servers, Discord servers or third party websites. 
 * :no_entry: Circumventing a ban will get you a permaban.
 * :no_entry: Blocking the Staff is grounds for an immediate permanent Ban.
 
