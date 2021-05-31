@@ -11,16 +11,16 @@
 
 ### Breaking any of these rules, depending on the breach, may result in a BAN:
 
-* :no_entry: Try to use the channel or forum that is specific to your needs.
-* :no_entry: Do not spam or @mention\tag people repeatedly or without need.
+* :no_entry: Try to use the forum or channel that is specific to your needs.
 * :no_entry: Keep things civil & respectful. Debates & banter are fine. Toxicity & personal insults are not.
+* :no_entry: Do not spam or @mention\tag people repeatedly or without need.
 * :no_entry: Disruptive behavior of any kind will not be tolerated. 
 * :no_entry: Harassment, abuse, hate speech, discriminatory speech, threats(including “made as a joke”), will not be tolerated. 
 * :no_entry: Do not reveal private information about any individuals.
 * :no_entry: Do not publicly accuse other users/players of misconduct -- use proper channels for reporting users/players to the Staff.
 * :no_entry: Do not post any content related to exploits, cheats, cracks, piracy or any kind of copyright breaching materials. 
 * :no_entry: Conducting any kind of economic activity for real money is strictly prohibited.
-* :no_entry: Do not advertise(repeatedly) other NWN servers, Discord servers or third party websites. 
+* :no_entry: Do not repeatedly advertise other NWN servers, Discord servers or third party websites. 
 * :no_entry: Circumventing a ban will get you a permaban.
 * :no_entry: Blocking the Staff is grounds for an immediate permanent Ban.
 
