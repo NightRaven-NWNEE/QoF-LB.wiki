@@ -9,45 +9,47 @@
  - All Characters start with 10 + 1(for level 1) Soul Power innately @ level 1.
  - All levels listed are your full Character Level.
 
-
+---
 ### *Total Innate Soul Power:*
+---
+
 ```
-Level x 1.5 + 10 = Soul Power (Always Rounded Down)
-
-Level 1 x 1.5 + 10 = 11
-
-Level 40 x 1.5 + 10 = 70
-
-Level 60 x 1.5 + 10 = 100
+Level x 1.5 + 10 = Total Soul Power (Always Rounded Down)
 ```
+
+- *Examples:*
+  - Level 1 x 1.5 + 10 = 11
+  - Level 40 x 1.5 + 10 = 70
+  - Level 60 x 1.5 + 10 = 100
 
 </n>
 
-### *Types of Soul Powers:*
-Power Type | Available Effects
+---
+### *Soul Power Types:*
+---
+Type | Available Effects
 ---|---
-Soul Auras | Variable, Activated
-Soul Creation | Heals, Summoning
-Soul Curses | Debuffs, Curses
-Soul Illusion | Variable, Buffs, Attacks, Debuffs
-Soul Inspiration | Attack \ Ability Buffs
-Soul Protection | Protection Buffs
-Soul Shifting | Shapeshifting
-
----
----
+Auras | Variable, Activated
+Creation | Heals, Summoning
+Curses | Damage, Debuffs, Curses
+Illusion | Variable, Buffs, Attacks, Debuffs
+Inspiration | Attack \ Ability Buffs
+Protection | Protection Buffs
+Shifting | Shapeshifting
 
 </n>
 
-</n>
-
+---
 ### *Soul Power Cost:*
-- 10 + 10 per Soul Power Level.
+---
+- 10 + 10 per Power Level.
+
+* **NOTE:** The max number of uses in the Level 40 and Level 60 tables are calculated as if you had full power and only cast from that power level.
 
 ```
 While the Level Cap is Level 40:
 ```
-Level Required | Name & Power Level | Power Cost | # Uses @ Level 40
+Level Required | Name & Power Level | Power Cost | Max # Uses
 ---|---|---|---
 0 | Cantrip | 10 | 7
 10 | Minor | 20 | 3
@@ -64,15 +66,14 @@ Level Required | Name & Power Level | Power Cost | # Uses @ Level 40
 When the Level Cap is eventually Level 60:
 ```
 
-Level Required | Name & Power Level | Power Cost | # Uses @ Level 60
+Level Required | Name & Power Level | Power Cost | Max # Uses
 ---|---|---|---
 0 | Cantrip | 10 | 10
-10 | Minor | 20 | 4
-20 | Lesser | 30 | 4
-30 | Greater | 40 | 3
+10 | Minor | 20 | 5
+20 | Lesser | 30 | 3
+30 | Greater | 40 | 2
 40 | Major | 50 | 2
 50 | Epic | 60 | 1
 60 | Ascendant | 70 | 1
 
----
 ---
