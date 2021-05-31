@@ -11,11 +11,11 @@
 
 ### Breaking any of these rules, depending on the breach, may result in a BAN:
 
-* :no_entry: Disruptive behavior of any kind will not be tolerated. 
-* :no_entry: Harassment, abuse, hate speech, discriminatory speech, threats(including “made as a joke”), will not be tolerated.
 * :no_entry: Try to use the channel or forum that is specific to your needs.
 * :no_entry: Do not spam or @mention\tag people repeatedly or without need.
-* :no_entry: Keep things civil & respectful. Debates & banter are fine. Toxicity & personal insults are not. 
+* :no_entry: Keep things civil & respectful. Debates & banter are fine. Toxicity & personal insults are not.
+* :no_entry: Disruptive behavior of any kind will not be tolerated. 
+* :no_entry: Harassment, abuse, hate speech, discriminatory speech, threats(including “made as a joke”), will not be tolerated. 
 * :no_entry: Do not reveal private information about any individuals.
 * :no_entry: Do not publicly accuse other users/players of misconduct -- use proper channels for reporting users/players to the Staff.
 * :no_entry: Do not post any content related to exploits, cheats, cracks, piracy or any kind of copyright breaching materials. 
@@ -25,7 +25,7 @@
 * :no_entry: Blocking the Staff is grounds for an immediate permanent Ban.
 
 #### In addition to the above, these apply on Github:
-* :no_entry: Follow the [Github Terms of Service](https://docs.github.com/en/github/site-policy/).
+* :no_entry: Follow the [Github Terms of Service](https://docs.github.com/en/github/site-policy/github-terms-of-service).
 * :no_entry: Follow the [Github Community Guidelines](https://docs.github.com/en/github/site-policy/github-community-guidelines).
 
 #### In addition to the above, these apply on Discord:
