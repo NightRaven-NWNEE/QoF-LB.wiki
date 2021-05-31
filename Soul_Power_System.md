@@ -6,7 +6,7 @@
      - [PlayerName] casts Aura of Healing.
    - Ascendant Text: 
      - [PlayerName] casts Ascendant Aura of Healing.
- - All Characters start with 10 + 1 (level 1) Soul Power innately @ level 1.
+ - All Characters start with 10 + 1(for level 1) Soul Power innately @ level 1.
  - All levels listed are your full Character Level.
 
 
