@@ -1,11 +1,5 @@
 > ### Soul Power System (SPS)
 ---
-**NOTE:**
- - The power of the ability determines the cost, power level, and name the ability is cast as. The textual exception being cantrips. Text Examples are listed below:
-   - Cantrip Text:
-     - [PlayerName] casts Aura of Healing.
-   - Ascendant Text: 
-     - [PlayerName] casts Ascendant Aura of Healing.
  - All Characters start with 10 + 1(for level 1) Soul Power innately @ level 1.
  - All levels listed are your full Character Level.
 
@@ -42,7 +36,14 @@ Shifting | Shapeshifting
 ---
 ### *Soul Power Cost:*
 ---
-- 10 + 10 per Power Level.
+- Cost: 10 + 10 per Power Level.
+
+**NOTE:**
+ - The power of the ability determines the cost, power level, and name the ability is cast as. The textual exception being cantrips. Text Examples are listed below:
+   - Cantrip Text:
+     - [PlayerName] casts Aura of Healing.
+   - Ascendant Text: 
+     - [PlayerName] casts Ascendant Aura of Healing.
 
 * **NOTE:** The max number of uses in the Level 40 and Level 60 tables are calculated as if you had full power and only cast from that power level.
 
