@@ -77,3 +77,4 @@ Level Required | Name & Power Level | Power Cost | Max # Uses
 60 | Ascendant | 70 | 1
 
 ---
+---
