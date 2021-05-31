@@ -25,7 +25,7 @@ Type | Available Effects
 ---|---
 Auras | Variable, Activated
 Creation | Heals, Summoning
-Curses | Damage, Debuffs, Curses
+Curses | Damage, Lifedrains, Debuffs
 Illusion | Variable, Buffs, Attacks, Debuffs
 Inspiration | Attack \ Ability Buffs
 Protection | Protection Buffs
