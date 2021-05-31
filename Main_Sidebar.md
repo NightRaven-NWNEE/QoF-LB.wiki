@@ -26,6 +26,10 @@
 
 </n>
 
+- **[Soul Power System](https://github.com/NightRaven-NWNEE/QoF-LB/wiki/Soul_Power_System)**
+  - [Full Soul Powers Details List](https://github.com/NightRaven-NWNEE/QoF-LB/wiki/All_Soul_Powers)
+</n>
+
 - **[Race Index](https://github.com/NightRaven-NWNEE/QoF-LB/wiki/Races)**
   - [Full Race Details List](https://github.com/NightRaven-NWNEE/QoF-LB/wiki/All_Races)
 </n>
