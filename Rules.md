@@ -5,7 +5,7 @@
 * :eye: * If you see anyone breaking these rules, please PM any of the Staff. *
 * :eye: * We welcome constructive criticism but have zero tolerance for harassment. *
 * :eye: * The rules are NOT negotiable. Do not argue with the Staff. *
-* :eye: * We reserve the right to delete any messages/posts by & ban anyone who we deem to be violating the spirit of these rules. *
+* :eye: * We reserve the right to delete any messages or posts by and ban anyone who we deem to be violating the spirit of these rules. *
 * :eye: * We reserve the right to alter & make additions to these rules at any time if we deem it necessary. *
 
 
