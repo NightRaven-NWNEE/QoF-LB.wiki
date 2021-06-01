@@ -8,6 +8,9 @@
 
 * **[Homepage](https://github.com/NightRaven-NWNEE/QoF-LB)**
 
+* **[Website - WIP](https://nightraven-nwnee.github.io/QoF-LB/)** 
+  - *Barely started work on this, top link is the website for now*
+
 * **[Rules](https://github.com/NightRaven-NWNEE/QoF-LB/wiki/Rules)**
 
 * **[FAQ](https://github.com/NightRaven-NWNEE/QoF-LB/wiki/FAQ)**
