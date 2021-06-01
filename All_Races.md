@@ -45,7 +45,6 @@ Special Abilities:
 -------------------------------------------
 >> ###	Merfolk
 -------------------------------------------
-- Aquatic
 
 A merfolk is about 8 feet long from the top of the head to the end of the tail, and weighs about 400 pounds.
 
