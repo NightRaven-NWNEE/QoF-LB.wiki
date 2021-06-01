@@ -45,6 +45,7 @@ Special Abilities:
 -------------------------------------------
 >> ###	Merfolk
 -------------------------------------------
+- Aquatic
 
 A merfolk is about 8 feet long from the top of the head to the end of the tail, and weighs about 400 pounds.
 
@@ -141,9 +142,6 @@ Racial Abilities:
 - Breathless: Warforged are immune to the effects of breathing-based effects, spells and abilities.
 
 ```
-
-</n>
-
 
 </n>
 
@@ -1461,6 +1459,28 @@ Racial Abilities:
 - Resist Energy (Fire): 5/-.
 - Skill Affinity (Craft Armor): +2 racial bonus to Craft Armor checks.
 - Skill Affinity (Craft Weapon): +2 racial bonus to Craft Weapon checks.
+```
+
+</n>
+
+-------------------------------------------
+>> ###	Scro
+-------------------------------------------
+
+Scro are a race that has only recently begun to reappear in Wildspace.  They are highly militaristic and violent.  After their defeat in the First Unhuman Wars by the Elven spelljammer fleet, they sequestered themselves on a far crystal sphere and are now on a holy crusade to drive all non-scro out of Wildspace.  Physically they resemble orcs, standing tall and straight, with skin colors ranging from gray to burnt orange, to moss green, or even jet black or albino.
+
+```
+Scro Ability Adjustments: 
++4 Str, +2 Dex, +2 Con, -2 Cha.
+
+Gender: 
+Creature Size: 
+Favored Class (Fighter): A multiclass scro's fighter class does not count when determining whether he suffers an XP penalty for multiclassing.
+
+Racial Abilities:
+- Darkvision: Scro are able to see in the dark.
+- Light Armor Proficiency. 
+- Simple Weapon Proficiency.
 ```
 
 </n>
