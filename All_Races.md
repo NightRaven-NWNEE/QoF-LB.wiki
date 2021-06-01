@@ -9,7 +9,7 @@ ALL RACES
 
 ---
 ---
-> ## Aberration
+> ## Race: Aberration
 -------------------------------------------
 >> ###	Illithid
 -------------------------------------------
@@ -41,7 +41,7 @@ Special Abilities:
 
 </n>
 
-> ## Aquatic
+> ## Race: Aquatic
 -------------------------------------------
 >> ###	Merfolk
 -------------------------------------------
@@ -66,7 +66,7 @@ Special Abilities:
 
 </n>
 
-> ## Construct
+> ## Race: Construct
 -------------------------------------------
 >> ###	Modron
 -------------------------------------------
@@ -315,7 +315,7 @@ Special Abilities:
 
 </n>
 
-> ## Dragon
+> ## Race: Dragon
 ----------------------------------------------------
 >> ###	Dragonborn
 ----------------------------------------------------
@@ -420,7 +420,7 @@ Special Abilities:
 
 </n>
 
-> ## Dwarf
+> ## Race: Dwarf
 -------------------------------------------
 >> ###	Arctic Dwarf
 -------------------------------------------
@@ -565,7 +565,7 @@ Special: Wild dwarves are small creatures and as such they can never use the fol
 
 </n>
 
-> ## Elf
+> ## Race: Elf
 -------------------------------------------
 >> ###	Avariel
 -------------------------------------------
@@ -690,7 +690,7 @@ Racial Abilities:
 
 </n>
 
-> ## Extraplanar
+> ## Race: Extraplanar
 -------------------------------------------
 >> ###	Githyanki
 -------------------------------------------
@@ -785,7 +785,7 @@ Packages: Nathri characters should only choose the default package for their cla
 
 </n>
 
-> ## Fey
+> ## Race: Fey
 -------------------------------------------
 >> ###	Grigs
 -------------------------------------------
@@ -956,7 +956,7 @@ Racial Abilities:
 
 </n>
 
-> ## Giant
+> ## Race: Giant
 -------------------------------------------
 >> ###	Half-Giant
 -------------------------------------------
@@ -1230,7 +1230,7 @@ Special: Trolls are large creatures and as such they can use Large weapons one-h
 
 </n>
 
-> ## Gnoll
+> ## Race: Gnoll
 -------------------------------------------
 >> ###	Flind
 -------------------------------------------
@@ -1274,7 +1274,7 @@ Racial Abilities:
 
 </n>
 
-> ## Gnome
+> ## Race: Gnome
 -------------------------------------------
 >> ###	Svirfneblin
 -------------------------------------------
@@ -1320,7 +1320,7 @@ Packages: Svirfneblin characters should only choose the default package for thei
 
 </n>
 
-> ## Goblinoid
+> ## Race: Goblinoid
 -------------------------------------------
 >> ###	Bugbear
 -------------------------------------------
@@ -1371,7 +1371,7 @@ Special Abilities:
 
 </n>
 
-> ## Halfling
+> ## Race: Halfling
 -------------------------------------------
 >> ###	Tallfellow Halfling
 -------------------------------------------
@@ -1406,7 +1406,7 @@ Packages: Tallfellow Halfling characters should only choose the default package 
 
 </n>
 
-> ## Lycanthorpe
+> ## Race: Lycanthorpe
 -------------------------------------------
 >> ###	Werewolf
 -------------------------------------------
@@ -1441,7 +1441,7 @@ Special Abilities:
 
 </n>
 
-> ## Monstrous
+> ## Race: Monstrous
 -------------------------------------------
 >> ###	Centaur
 -------------------------------------------
@@ -1607,7 +1607,7 @@ Special Abilities:
 
 </n>
 
-> ## Orc
+> ## Race: Orc
 -------------------------------------------
 >> ###	Orog
 -------------------------------------------
@@ -1655,7 +1655,7 @@ Racial Abilities:
 
 </n>
 
-> ## Outsider
+> ## Race: Outsider
 -------------------------------------------
 >> ###	Azer
 -------------------------------------------
@@ -1772,7 +1772,7 @@ Special Abilities:
 
 </n>
 
-> ## Planetouched
+> ## Race: Planetouched
 -------------------------------------------
 >> ###	Aasimar
 -------------------------------------------
@@ -2079,7 +2079,7 @@ Special Abilities:
 
 </n>
 
-> ## Plant
+> ## Race: Plant
 -------------------------------------------
 >> ###	Volodni
 -------------------------------------------
@@ -2109,7 +2109,7 @@ Racial Abilities:
 
 </n>
 
-> ## Reptilian
+> ## Race: Reptilian
 -------------------------------------------
 >> ###	Asabi
 -------------------------------------------
@@ -2240,7 +2240,7 @@ Special Abilities:
 
 </n>
 
-> ## Undead
+> ## Race: Undead
 -------------------------------------------
 >> ###	Lich
 -------------------------------------------
