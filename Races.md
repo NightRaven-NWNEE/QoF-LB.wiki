@@ -17,70 +17,16 @@ Racial Type | Name of Race
 [Fey](https://github.com/NightRaven-NWNEE/QoF-LB/wiki/All_Races#race-fey) | [Grig](https://github.com/NightRaven-NWNEE/QoF-LB/wiki/All_Races#grig), [Nixie](https://github.com/NightRaven-NWNEE/QoF-LB/wiki/All_Races#nixie), [Nymph](https://github.com/NightRaven-NWNEE/QoF-LB/wiki/All_Races#nymph), [Pixie](https://github.com/NightRaven-NWNEE/QoF-LB/wiki/All_Races#pixie), [Satyr](https://github.com/NightRaven-NWNEE/QoF-LB/wiki/All_Races#satyr)
 [Giant](https://github.com/NightRaven-NWNEE/QoF-LB/wiki/All_Races#race-giant) | [Half-Giant](https://github.com/NightRaven-NWNEE/QoF-LB/wiki/All_Races#half-giant), [Hill Giant](https://github.com/NightRaven-NWNEE/QoF-LB/wiki/All_Races#hill-giant), [Fire Giant](https://github.com/NightRaven-NWNEE/QoF-LB/wiki/All_Races#fire-giant), [Frost Giant](https://github.com/NightRaven-NWNEE/QoF-LB/wiki/All_Races#frost-giant), [Stone Giant](https://github.com/NightRaven-NWNEE/QoF-LB/wiki/All_Races#stone-giant), [Storm Giant](https://github.com/NightRaven-NWNEE/QoF-LB/wiki/All_Races#storm-giant), [Half-Ogre](https://github.com/NightRaven-NWNEE/QoF-LB/wiki/All_Races#half-ogre), [Ogre](https://github.com/NightRaven-NWNEE/QoF-LB/wiki/All_Races#ogre), [Troll](https://github.com/NightRaven-NWNEE/QoF-LB/wiki/All_Races#troll)
 [Gnoll](https://github.com/NightRaven-NWNEE/QoF-LB/wiki/All_Races#race-gnoll) | [Flind](https://github.com/NightRaven-NWNEE/QoF-LB/wiki/All_Races#flind), [Gnoll](https://github.com/NightRaven-NWNEE/QoF-LB/wiki/All_Races#gnoll)
-[Gnome](https://github.com/NightRaven-NWNEE/QoF-LB/wiki/All_Races#race-gnome) | [](https://github.com/NightRaven-NWNEE/QoF-LB/wiki/All_Races#), []()
-[Goblinoid](https://github.com/NightRaven-NWNEE/QoF-LB/wiki/All_Races#race-goblinoid) | [](https://github.com/NightRaven-NWNEE/QoF-LB/wiki/All_Races#), []()
-[Halfling](https://github.com/NightRaven-NWNEE/QoF-LB/wiki/All_Races#race-halfling) | [](https://github.com/NightRaven-NWNEE/QoF-LB/wiki/All_Races#), []()
-[Lycanthorpe](https://github.com/NightRaven-NWNEE/QoF-LB/wiki/All_Races#race-lycanthorpe) | [](https://github.com/NightRaven-NWNEE/QoF-LB/wiki/All_Races#), []()
-[Monstrous](https://github.com/NightRaven-NWNEE/QoF-LB/wiki/All_Races#race-monstrous) | [](https://github.com/NightRaven-NWNEE/QoF-LB/wiki/All_Races#), []()
-[Orc](https://github.com/NightRaven-NWNEE/QoF-LB/wiki/All_Races#race-orc) | [](https://github.com/NightRaven-NWNEE/QoF-LB/wiki/All_Races#), []()
-[Outsider](https://github.com/NightRaven-NWNEE/QoF-LB/wiki/All_Races#race-outsider) | [](https://github.com/NightRaven-NWNEE/QoF-LB/wiki/All_Races#), []()
-[Planetouched](https://github.com/NightRaven-NWNEE/QoF-LB/wiki/All_Races#race-planetouched) | [](https://github.com/NightRaven-NWNEE/QoF-LB/wiki/All_Races#), []()
-[Plant](https://github.com/NightRaven-NWNEE/QoF-LB/wiki/All_Races#race-plant) | [](https://github.com/NightRaven-NWNEE/QoF-LB/wiki/All_Races#), []()
-[Reptilian](https://github.com/NightRaven-NWNEE/QoF-LB/wiki/All_Races#race-reptilian) | [](https://github.com/NightRaven-NWNEE/QoF-LB/wiki/All_Races#), []()
-[Undead](https://github.com/NightRaven-NWNEE/QoF-LB/wiki/All_Races#race-undead) | [](https://github.com/NightRaven-NWNEE/QoF-LB/wiki/All_Races#), []()
-
-
-</n>
-
----
-> ### By Origin
----
-
-</n>
-
-Custom Races | CEP Races | NWN Races
---- | --- | ---
-[Aasimar]() | [Wemic](https://github.com/NightRaven-NWNEE/QoF-LB/wiki/) | [Dwarf](https://github.com/NightRaven-NWNEE/QoF-LB/wiki/Dwarf)
-[Chaond](https://github.com/NightRaven-NWNEE/QoF-LB/wiki/) | [Brownie](https://github.com/NightRaven-NWNEE/QoF-LB/wiki/) | [Elf](https://github.com/NightRaven-NWNEE/QoF-LB/wiki/Elf)
-[Air Genasi]() | [](https://github.com/NightRaven-NWNEE/QoF-LB/wiki/) | [Gnome](https://github.com/NightRaven-NWNEE/QoF-LB/wiki/Gnome)
-[Earth Genasi]() | [](https://github.com/NightRaven-NWNEE/QoF-LB/wiki/) | [Half-Elf](https://github.com/NightRaven-NWNEE/QoF-LB/wiki/Half-Elf)
-[Fire Genasi](https://github.com/NightRaven-NWNEE/QoF-LB/wiki/Half-Orc) | [](https://github.com/NightRaven-NWNEE/QoF-LB/wiki/) | [Half-Orc](https://github.com/NightRaven-NWNEE/QoF-LB/wiki/Half-Orc)
-[Water Genasi](https://github.com/NightRaven-NWNEE/QoF-LB/wiki/Halfling) | [](https://github.com/NightRaven-NWNEE/QoF-LB/wiki/) | [Halfling](https://github.com/NightRaven-NWNEE/QoF-LB/wiki/Halfling)
-[Tanarukk](https://github.com/NightRaven-NWNEE/QoF-LB/wiki/) | [](https://github.com/NightRaven-NWNEE/QoF-LB/wiki/) | [Human](https://github.com/NightRaven-NWNEE/QoF-LB/wiki/)
-[*](https://github.com/NightRaven-NWNEE/QoF-LB/wiki/) |
-[*](https://github.com/NightRaven-NWNEE/QoF-LB/wiki/) |
-[*](https://github.com/NightRaven-NWNEE/QoF-LB/wiki/) |
-[*](https://github.com/NightRaven-NWNEE/QoF-LB/wiki/) |
-[*](https://github.com/NightRaven-NWNEE/QoF-LB/wiki/) |
-[*](https://github.com/NightRaven-NWNEE/QoF-LB/wiki/) |
-[*](https://github.com/NightRaven-NWNEE/QoF-LB/wiki/) |
-[*](https://github.com/NightRaven-NWNEE/QoF-LB/wiki/) |
-[*](https://github.com/NightRaven-NWNEE/QoF-LB/wiki/) |
-[*](https://github.com/NightRaven-NWNEE/QoF-LB/wiki/) |
-[*](https://github.com/NightRaven-NWNEE/QoF-LB/wiki/) |
-[*](https://github.com/NightRaven-NWNEE/QoF-LB/wiki/) |
-[*](https://github.com/NightRaven-NWNEE/QoF-LB/wiki/) |
-[*](https://github.com/NightRaven-NWNEE/QoF-LB/wiki/) |
-[*](https://github.com/NightRaven-NWNEE/QoF-LB/wiki/) |
-[*](https://github.com/NightRaven-NWNEE/QoF-LB/wiki/) |
-[*](https://github.com/NightRaven-NWNEE/QoF-LB/wiki/) |
-[*](https://github.com/NightRaven-NWNEE/QoF-LB/wiki/) |
-[*](https://github.com/NightRaven-NWNEE/QoF-LB/wiki/) |
-[*](https://github.com/NightRaven-NWNEE/QoF-LB/wiki/) |
-[*](https://github.com/NightRaven-NWNEE/QoF-LB/wiki/) |
-[*](https://github.com/NightRaven-NWNEE/QoF-LB/wiki/) |
-[*](https://github.com/NightRaven-NWNEE/QoF-LB/wiki/) |
-[*](https://github.com/NightRaven-NWNEE/QoF-LB/wiki/) |
-[*](https://github.com/NightRaven-NWNEE/QoF-LB/wiki/) |
-[*](https://github.com/NightRaven-NWNEE/QoF-LB/wiki/) |
-[*](https://github.com/NightRaven-NWNEE/QoF-LB/wiki/) |
-[*](https://github.com/NightRaven-NWNEE/QoF-LB/wiki/) |
-[*](https://github.com/NightRaven-NWNEE/QoF-LB/wiki/) |
-[*](https://github.com/NightRaven-NWNEE/QoF-LB/wiki/) |
-[*](https://github.com/NightRaven-NWNEE/QoF-LB/wiki/) |
-[*](https://github.com/NightRaven-NWNEE/QoF-LB/wiki/) |
-[*](https://github.com/NightRaven-NWNEE/QoF-LB/wiki/) |
-[*](https://github.com/NightRaven-NWNEE/QoF-LB/wiki/) |
-[*](https://github.com/NightRaven-NWNEE/QoF-LB/wiki/) |
+[Gnome](https://github.com/NightRaven-NWNEE/QoF-LB/wiki/All_Races#race-gnome) | [Svirfneblin (Deep Gnome)](https://github.com/NightRaven-NWNEE/QoF-LB/wiki/All_Races#svirfneblin)
+[Goblinoid](https://github.com/NightRaven-NWNEE/QoF-LB/wiki/All_Races#race-goblinoid) | [Bugbear](https://github.com/NightRaven-NWNEE/QoF-LB/wiki/All_Races#bugbear), [Goblin](https://github.com/NightRaven-NWNEE/QoF-LB/wiki/All_Races#goblin)
+[Halfling](https://github.com/NightRaven-NWNEE/QoF-LB/wiki/All_Races#race-halfling) | [Tallfellow Halfling](https://github.com/NightRaven-NWNEE/QoF-LB/wiki/All_Races#tallfellow-halfling)
+[Lycanthorpe](https://github.com/NightRaven-NWNEE/QoF-LB/wiki/All_Races#race-lycanthorpe) | [Werewolf](https://github.com/NightRaven-NWNEE/QoF-LB/wiki/All_Races#werewolf)
+[Monstrous](https://github.com/NightRaven-NWNEE/QoF-LB/wiki/All_Races#race-monstrous) | [Centaur](https://github.com/NightRaven-NWNEE/QoF-LB/wiki/All_Races#centaur), [Doppleganger](https://github.com/NightRaven-NWNEE/QoF-LB/wiki/All_Races#doppleganger), [Gargoyle](https://github.com/NightRaven-NWNEE/QoF-LB/wiki/All_Races#gargoyle), [Minotaur](https://github.com/NightRaven-NWNEE/QoF-LB/wiki/All_Races#minotaur), [Yuan-ti](https://github.com/NightRaven-NWNEE/QoF-LB/wiki/All_Races#yuan-ti-1)
+[Orc](https://github.com/NightRaven-NWNEE/QoF-LB/wiki/All_Races#race-orc) | [Orog](https://github.com/NightRaven-NWNEE/QoF-LB/wiki/All_Races#orog), [Scro](https://github.com/NightRaven-NWNEE/QoF-LB/wiki/All_Races#scro)
+[Outsider](https://github.com/NightRaven-NWNEE/QoF-LB/wiki/All_Races#race-outsider) | [Azer](https://github.com/NightRaven-NWNEE/QoF-LB/wiki/All_Races#azer), [Rakshasa](https://github.com/NightRaven-NWNEE/QoF-LB/wiki/All_Races#rakshasa), [Naztharune Rakshasa](https://github.com/NightRaven-NWNEE/QoF-LB/wiki/All_Races#naztharune-rakshasa), [Zakya Rakshasa](https://github.com/NightRaven-NWNEE/QoF-LB/wiki/All_Races#zakya-rakshasa)
+[Planetouched](https://github.com/NightRaven-NWNEE/QoF-LB/wiki/All_Races#race-planetouched) | [Aasimar](https://github.com/NightRaven-NWNEE/QoF-LB/wiki/All_Races#aasimar), [Chaond](https://github.com/NightRaven-NWNEE/QoF-LB/wiki/All_Races#chaond), [Air Genasi](https://github.com/NightRaven-NWNEE/QoF-LB/wiki/All_Races#air-genasi), [Earth Genasi](https://github.com/NightRaven-NWNEE/QoF-LB/wiki/All_Races#earth-genasi), [Fire Genasi](https://github.com/NightRaven-NWNEE/QoF-LB/wiki/All_Races#fire-genasi), [Water Genasi](https://github.com/NightRaven-NWNEE/QoF-LB/wiki/All_Races#water-genasi), [Fey'ri](https://github.com/NightRaven-NWNEE/QoF-LB/wiki/All_Races#fey'ri), [Tanarukk](https://github.com/NightRaven-NWNEE/QoF-LB/wiki/All_Races#tanarukk), [Tiefling](https://github.com/NightRaven-NWNEE/QoF-LB/wiki/All_Races#tiefling), [Tuladhara](https://github.com/NightRaven-NWNEE/QoF-LB/wiki/All_Races#tuladhara), [Zenythri](https://github.com/NightRaven-NWNEE/QoF-LB/wiki/All_Races#zenythri)
+[Plant](https://github.com/NightRaven-NWNEE/QoF-LB/wiki/All_Races#race-plant) | [Volodni](https://github.com/NightRaven-NWNEE/QoF-LB/wiki/All_Races#volodni)
+[Reptilian](https://github.com/NightRaven-NWNEE/QoF-LB/wiki/All_Races#race-reptilian) | [Asabi](https://github.com/NightRaven-NWNEE/QoF-LB/wiki/All_Races#asabi), [Khaasta](https://github.com/NightRaven-NWNEE/QoF-LB/wiki/All_Races#khaasta), [Kobold](https://github.com/NightRaven-NWNEE/QoF-LB/wiki/All_Races#kobold), [Lizardfolk](https://github.com/NightRaven-NWNEE/QoF-LB/wiki/All_Races#lizardfolk), [Troglodyte](https://github.com/NightRaven-NWNEE/QoF-LB/wiki/All_Races#troglodyte)
+[Undead](https://github.com/NightRaven-NWNEE/QoF-LB/wiki/All_Races#race-undead) | [Lich](https://github.com/NightRaven-NWNEE/QoF-LB/wiki/All_Races#lich), [Shadow](https://github.com/NightRaven-NWNEE/QoF-LB/wiki/All_Races#shadow), [Vampire](https://github.com/NightRaven-NWNEE/QoF-LB/wiki/All_Races#vampire), [Wraith](https://github.com/NightRaven-NWNEE/QoF-LB/wiki/All_Races#wraith)
 
 </n>
