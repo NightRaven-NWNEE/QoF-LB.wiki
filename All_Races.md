@@ -1748,7 +1748,7 @@ Racial Abilities:
 </n>
 
 -------------------------------------------
->> ###	Fire Genasi - Planetouched
+>> ###	Fire Genasi
 -------------------------------------------
 
 Genasi are descended from elemental-related creatures, such as efreet, dao, djinn, jann, and marids, among others. Most of them have had no direct contact with their elemental forebearers, but the signs of their heritage are apparent. Genasi take great pride in their distinctive features and abilities.
