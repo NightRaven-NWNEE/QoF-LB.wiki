@@ -238,7 +238,6 @@ Special Abilities:
 -------------------------------------------
 >> ###	Minotaur
 -------------------------------------------
-- Humanoid (Monstrous)
 
 Minotaurs are strong, fiercely territorial creatures often found in vast underground labyrinths. Minotaurs are evil giant muscular humanoids with fur-covered bodies and bull-like heads. It was once believed that all minotaurs were male, actually cursed humans that had been altered by the gods or a demon lord, to become a minotaur. That legend proved false as female minotaurs became more prevalent over the years.
 
@@ -276,7 +275,6 @@ Special: Minotaurs are large creatures and as such they can use Large weapons wi
 -------------------------------------------
 >> ###	Yuan-ti
 -------------------------------------------
-- Humanoid (Monstrous)
 
 The Yuan-ti are descended from humans whose bloodlines have been mixed and mingled with those of snakes. Their evilness, cunning, and ruthlessness are legendary, as is their ability to ally with any race as the situation suits. In Yuan-ti society, Purebloods comprise the nobility while Abominations are the fighting force. Yuan-ti constantly scheme to advance their own dark agendas. They are calculating and suave enough to form alliances with other creatures, usually also evil, but they always put their own interests first. Because of their intelligence, yuan-ti purebloods are able to organize themselves and fight with skill comparable to that of any race. They plan elaborate traps and utilize their surroundings superbly in combat, preferring ambushes to direct confrontation. They prefer ranged attacks and spells to melee and will sacrifice the least desirable members of the community in hand-to-hand combat.
 
