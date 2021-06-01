@@ -524,7 +524,7 @@ Racial Abilities:
 </n>
 
 -------------------------------------------
->> ###	Wild Dwarf - Humanoid (Dwarf)
+>> ###	Wild Dwarf
 -------------------------------------------
 
 Wild dwarves are primitive inhabitants of the jungle. They have largely rejected the clan based craft- and smith-oriented culture of their dwarf cousins, choosing instead to live in hunting bands with ever shifting memberships. Wild dwarves are dark-skinned, short and stout, with dark brown eyes. Their heavenly tattooed bodies are covered with grease to ward off insects. This dwarven subrace was little-known except by those familiar with the jungles of South Faerûn. The jungle dwarves were smaller than most other dwarves but sturdy and well-muscled. Over millennia in the hot jungles, they had developed a strong resistance to heat and disease. They wore very little, if any, clothing, and greased their tattoo-covered dark skin to keep away insects and make themselves slippery. Both males and females could grow beards, and their beards and woven hair provided satisfactory covering for their otherwise naked bodies. They often plastered themselves, skin and hair, with dried mud, which served as a surprisingly effective armor. For adornment, they carved earrings, bracelets and necklaces out of bone. 
