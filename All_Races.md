@@ -148,7 +148,6 @@ Racial Abilities:
 -------------------------------------------
 >> ###	Centaur
 -------------------------------------------
-- Humanoid (Monstrous)
 
 A centaur is as big as a heavy horse, but much taller and slightly heavier. A centaur is about 7 feet tall and weighs about 2,100 pounds.
 
@@ -182,7 +181,6 @@ Special Abilities:
 -------------------------------------------
 >> ###	Doppleganger
 -------------------------------------------
-- Humanoid (Monstrous)
 
 Doppelgangers are monstrous humanoids, infamous for their shapeshifting abilities that allow them to mimic almost any humanoid creature. They are lazy but cunning creatures, who kill or dispose of people then assume their place. While not actually evil, doppelgangers are extremely self-centered and liable to look down on their victims. They are believed to be an artificial race, created by the Creator Race known as the batrachi. They have a fondness for working with the magically inclined, mainly being used as assassins or in elaborate plots to usurp power.
 
@@ -212,7 +210,6 @@ Special Abilities:
 -------------------------------------------
 >> ###	Gargoyle
 -------------------------------------------
-- Humanoid (Monstrous)
 
 Gargoyles often appear to be winged stone statues. They can perch indefinitely without moving and use this disguise to surprise their foes. They require no food, water, or air, but often eat their fallen foes out of fondness for inflicting pain.
 
