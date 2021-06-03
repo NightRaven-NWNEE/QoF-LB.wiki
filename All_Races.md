@@ -1,3 +1,5 @@
+# THIS PAGE IS NOT COMPLETE! 
+- THE LISTED INFORMATION FOR EACH RACE IS CURRENTLY NOT ACCURATE, VERIFIED OR COMPLETE. STILL A WIP!
 
 ALL RACES 
  - Inspired by NWN1-PRC, NWN2, NWN2-PRC, and the Web 
@@ -5,13 +7,13 @@ ALL RACES
 > Race Type
 >> Race
 
-</n>
+<br>
 
 ---
 ---
 > ## Race: Aberration
 -------------------------------------------
->> ###	Illithid
+ >> ###	Illithid
 -------------------------------------------
 
 Illithid, known commonly as mind flayers, Illithid meaning "mind flayers" or "mind rulers" in Undercommon, are evil and sadistic beings, feared by sentient creatures on many worlds across the multiverse due to their powerful innate psionic abilities. They are so insidious, diabolical and powerful that all denizens of the dark fear them. Dwellers of deep Underdark areas, these alien humanoid-looking aberrations sought to expand their dominion over all other creatures, controlling their minds to use them as hopeless slaves and devouring their brains for sustenance. They bend others to their will and shatter enemies' minds. Despite their strange appearance, with greenish-mauve rubbery flesh and tentacled head, illithids are quite charismatic and able to persuade others to follow their demands. This is due to their innate psionic ability to read and control the thoughts of lesser creatures.
@@ -20,16 +22,15 @@ Mind Flayers are slight, having a tall but thin build and possessing less streng
 
 ```
 Illithid Ability Adjustments:
--2 Str, -2 Con, +6 Int, -2 Wis, +2 Cha.  -=- ORIG: −2 Str, −4 Con, +4 Int, +2 Wis, +2 Cha
+−2 Str, −4 Con, +4 Int, +2 Wis, +2 Cha
 
 Gender: None.
 Creature Size: Medium.
 Favored Class (Wizard): A multiclass illithid's wizard class does not count when determining whether he suffers an XP penalty for multiclassing.
 
 Racial Abilities:
-- Light Sensitivity: At Dawn or Dusk(-1) and during the Daytime(-2) you receive a penalty to attack rolls, saves and skills when the weather is clear and the sun is bright.
 - Darkvision: Illithids are able to see in the dark.
-- Immunity: Mind-Affecting Spells.
+- Immunity: Mind-Affecting.
 - Spell Resistance: 25 + 1 per Character Level.
 
 Special Abilities:
@@ -38,12 +39,11 @@ Special Abilities:
 - Charm Monster, 1 Use/Day.
 - Charm Person, 1 Use/Day.
 ```
-
-</n>
+<br>
 
 > ## Race: Aquatic
 -------------------------------------------
->> ###	Merfolk
+ >> ###	Merfolk
 -------------------------------------------
 
 A merfolk is about 8 feet long from the top of the head to the end of the tail, and weighs about 400 pounds.
@@ -63,11 +63,11 @@ Racial Abilities:
 Special Abilities:
 ```
 
-</n>
+<br>
 
 > ## Race: Construct
 -------------------------------------------
->> ###	Modron
+ >> ###	Modron
 -------------------------------------------
 
 The existence of the rogue modrons adds a twist to the rigid hierarchy of modron society. Sometimes commands are misinterpreted (even among the modrons), and contradictory instructions can pass through two separate chains of command to the same modron. Although exceedingly rare; this conflict can easily lead to a modron going insane, abandoning its duties, and turning rogue. Other contradictions in experience, such as on the chaotic plane of Limbo, can also cause a modron to go rogue. Even more rarely, the seeds of disobedience occur naturally within a modron, so that it grows discontent with service to the bureaucracy as a whole, even without an outside contradiction confronting it. Sages theorize that perhaps Primus himself plants these seeds in order to gain a further understanding of the universe.
@@ -108,10 +108,8 @@ Racial Abilities:
 
 ```
 
-</n>
-
 -------------------------------------------
->> ###	Warforged
+ >> ###	Warforged
 -------------------------------------------
 
 Warforged were originally created on Ebberron as mindless war machines, an army of constructs able to fight without food and water. As a side-effect of the processes used to create them, however, they gained sentience. At first this was a boon, as now there was no need for a living general to travel with them, but eventually the war came to an end, as all wars do. As they couldn't destroy the now-sentient race of living constructs, they were instead freed and abandoned, left to find their own way in the world that created them. 
@@ -142,11 +140,11 @@ Racial Abilities:
 
 ```
 
-</n>
+<br>
 
 > ## Race: Dragon
 ----------------------------------------------------
->> ###	Dragonborn
+ >> ###	Dragonborn
 ----------------------------------------------------
 
 Born to fight, dragonborn are a race of wandering mercenaries, soldiers, and adventurers. Long ago, their empire contended for worldwide dominion, but now only a few rootless clans of these honorable warriors remain to pass on their legends of ancient glory.
@@ -170,6 +168,7 @@ Dragonborn Ability Adjustments:
 Gender: .
 Creature Size: Medium.
 Favored Class (Sorcerer): A multiclass dragonborns sorcerer class does not count when determining whether he suffers an XP penalty for multiclassing.
+Special: The player chooses a dragon variety when taking this race.
 
 Racial Abilities:
 - Low-Light Vision
@@ -180,26 +179,26 @@ Racial Abilities:
 - +2 Racial bonus to Intimidate and Lore checks:
 
 Special Abilities:
-- Breath of Choice
+- Breath Weapon (Based on Dragon Type), 1/Day: Dragonborn have the ability to use their native element as a breath weapon.
+- Dragonborn Fury (Ex): When a Dragonborn takes damage that would make them injured(50% or less hit points), they enter a rage that gives them a temporary +2 bonus to Strength until they are no longer injured.
 
 ```
 
-</n>
-
 -------------------------------------------
->> ###	Dragonkin
+ >> ###	Dragonkin
 -------------------------------------------
 
 Dragonkin are large humanoid creatures believed to be cousins to dragons.  Standing 8 to 9 feet tall, they are covered with a scaled hide that could be colored anywhere from dark yellow ochre to reddish brown, sometimes with darker spots or bands.  Their heads are decidedly draconic in shape, with a mane of thick hair behind small horns. Their wings vary from gold and green, to colors that match their scales. They tend to either live in barbarian tribes or serve human masters.
 
 ```
 Dragonkin Ability Adjustments: 
-+6 Str, +2 Con, +4 Wis.
+
+-=- ORIG: +8 Str, +2 Dex, +2 Con, +4 Wis, +2 Cha.
 
 Gender: None.
 Creature Size: Large.
 Favored Class (Barbarian): A multiclass dragonkin's barbarian class does not count when determining whether he suffers an XP penalty for multiclassing.
-Special: The player chooses a dragon variety when taking this race.
+
 
 Racial Abilities:
 - Large Stature: 
@@ -208,19 +207,15 @@ Racial Abilities:
   +4 size bonus on special attack checks (bull rushes, grapples, overruns, and trips).
   -4 size penalty on Hide checks.
 - Darkvision: Allows them to see farther in the dark.
-- Energy Immunity: Based on Dragon Type.
 
 Special Abilities:
-- Breath Weapon (Based on Dragon Type), 1/Day: Dragonkin have the ability to use their native element as a breath weapon.
-- Wing Buffet, 1/Day: Dragonkin have the ability to use their wings to push back and knock an opponent from their feet with a strong gust of air.
+
 
 Special: Dragonkin are large creatures and as such they can use Large weapons with a shield, such as the greataxe, greatsword, halberd, and scythe.
 ```
 
-</n>
-
 -------------------------------------------
->> ###	Half-Dragon
+ >> ###	Half-Dragon
 -------------------------------------------
 
 A dragon's magical nature allows it to breed with virtually any creature. Conception usually occurs while the dragon has changed it's shape, it then abandons the crossbreed offspring. Half-dragons are always more formidable than others of their kind that do not have dragon blood, and their appearance betrays their nature--scales, elongated features, reptilian eyes, and exaggerated teeth and claws. Sometimes they have wings. Half-dragons are only rarely the result of dragons mating with other creatures—most are the result of strange magical experiments. In most cases, a successful creation breeds true with others of its kind, as with the dreaded dracolisk.
@@ -229,14 +224,17 @@ Half-Dragons typically don't coexist with other races, they are often seen as fr
 
 ```
 Half-Dragon Ability Adjustments: 
-+4 Str, +2 Con, +2 Int.  -=- ORIG: Str +8, Dex +0, Con +2, Int +2, Wis +0, Cha +2.
++4 Str, +2 Con, +2 Int.  
+-=- ORIG: Str +8, Con +2, Int +2, Cha +2.
 
 Gender: Male or Female.
 Creature Size: Medium.
 Favored Class (Any): When determining whether a multiclass half-dragon suffers an XP penalty for multiclassing, the highest-level class does not count.
+Special: The player chooses a dragon variety when taking this race.
 
 Racial Abilities:
 - Darkvision: Half-Dragons are able to see in the dark.
+- Low-Light Vision
 - Energy Immunity: Based on Dragon Type.
 - Immunity: Paralysis.
 - Immunity: Sleep.
@@ -244,14 +242,13 @@ Racial Abilities:
 
 Special Abilities:
 - Breath Weapon (Based on Dragon Type), 1/Day: Half-Dragons have the ability to use their native element as a breath weapon.
-- Dive: +2 attack while suffering -2 to armor class. A successful hit does double damage.
-```
 
-</n>
+```
+<br>
 
 > ## Race: Dwarf
 -------------------------------------------
->> ###	Arctic Dwarf
+ >> ###	Arctic Dwarf
 -------------------------------------------
 
 Arctic Dwarves, also known as Inugaakalikurit (EE-nu-GA-ka-LEE-ku-rit), are a race of dwarves located in the isolated reaches of the Great Glacier in Faerûn's northernmost reaches. Native from mountains at the heart of the great glacier and other northerly regions, arctic dwarves are little known to the outside world. Arctic dwarves have a different origin than most of the other dwarves in Faerûn as well as the duergar, and are significantly different physiologically and culturally from other members of the Stout Folk, so much that they might be considered their own race. Arctic dwarves were almost entirely unheard of until relatively recent, when a group of them began settling the edges of Luruar a century ago. Unlike other dwarves, arctic dwarves have little interest in mining or crafts, instead devoting themselves to hunting, raising children and leisure. Traditional dwarven strictures, such as those imposed by family and clan hold little weight in arctic dwarf society.
@@ -285,14 +282,12 @@ Racial Abilities:
 
 Special: Artic dwarves are small creatures and as such they can never use the following Large weapons: bastard sword, dire mace, two-bladed sword, double axe, greataxe, greatsword, halberd, heavy flail, quarterstaff, scythe and spear.
 
-Packages: Arctic dwarf characters should only choose the default package for their class, as the other packages may give the artic dwarf weapons they cannot use.
+Packages: Arctic dwarf characters should only choose the custom package for their class, as the other packages may give the arctic dwarf weapons they cannot use.
 
 ```
 
-</n>
-
 -------------------------------------------
->> ###	Duergar
+ >> ###	Duergar
 -------------------------------------------
 
 The Duergar, also known as gray dwarves, descended from a dwarf clan enslaved by mind flayers and subsequently suffered for generations under enslavement and cruel experimentation at the hand of their cruel masters. Finally they managed to recover their freedom as a bitter and evil race with limited psionic powers. Averaging 4 feet tall and weighing as much as an adult human, Duergars tend to be broad-shouldered, wiry and lean. The skin of a Duergar is light or dark gray, and their eyes are usually a dull black. Both genders are usually bald, with males having long gray beards and mustaches. Male and female duergar are bald, and women do not grow beards. They are much thinner than other dwarves, with severe facial expressions, gray hair and gray skin.
@@ -306,7 +301,6 @@ Creature Size: Medium.
 Favored Class (Fighter): A multiclass duergar's fighter class does not count when determining whether he suffers an XP penalty for multiclassing.
 
 Racial Abilities:
-- Light Sensitivity: At Dawn or Dusk(-1) and during the Daytime(-2) you receive a penalty to attack rolls, saves and skills when the weather is clear and the sun is bright.
 - Darkvision: Duergar are able to see in the dark.
 - Immunity: Phantasm - Duergar are immune to phantasms such as Weird and Phantasmal Killer.
 - Immunity: Paralysis - Duergar are immune to paralysis.
@@ -319,7 +313,7 @@ Racial Abilities:
 - Partial Skill Affinity (Listen): +1 racial bonus to Listen checks.
 - Partial Skill Affinity (Spot): +1 racial bonus to Spot checks.
 - Skill Affinity (Appraise): +2 racial bonus to Appraise checks.
-- Skill Affinity (Craft Armor): +2 racial bonus to Craft Armor checks.
+- Skill Affinity (Craft Armor): +2 racial bonus to Craft Armor.
 - Skill Affinity (Craft Weapon): +2 racial bonus to Craft Weapon checks.
 - Skill Affinity (Lore): +2 racial bonus to Lore checks.
 - Skill Affinity (Move Silently): +4 racial bonus to Move Silently checks.
@@ -328,10 +322,8 @@ Special Abilities:
 - Invisibility, 1/Day.
 ```
 
-</n>
-
 -------------------------------------------
->> ###	Mul
+ >> ###	Mul
 -------------------------------------------
 
 Muls are a cross between humans and dwarves, force-bred to be slaves and gladiators.  They combine human height and adaptability with dwarven musculature and resilience.  Unlike other half-breeds, they are sterile, so the only way to make more is to breed more humans and dwarves.  Muls are stoic and dull to pain, able to easily ignore bruises and other pains of life due to their raising.  Even those that find freedom still are rarely able to escape their past, as each is marked with tattoos showing their history, owners, and so on.  Even untattooed muls are valuable to slavers, as its cheaper to "retrieve" an "escaped" mul than to try and breed a new one.  Physically they are second only to the half-giant in strength, and range in height up to 7' tall and 250 pounds in weight.  They carry almost no fat, and are often hairless, with copper-colored skin.  Common facial features include angular, almost protrusive eye ridges, and ears that point sharply backwards against the temples.
@@ -346,14 +338,12 @@ Favored Class (Fighter): A multiclass mul's fighter class does not count when de
 
 Racial Abilities:
 - Darkvision: Muls are able to see in the dark.
-- Damage Resistance (All): 1/-.
+- Damage Resistance (Physical): 5/-.
 
 ```
 
-</n>
-
 -------------------------------------------
->> ###	Wild Dwarf
+ >> ###	Wild Dwarf
 -------------------------------------------
 
 Wild dwarves are primitive inhabitants of the jungle. They have largely rejected the clan based craft- and smith-oriented culture of their dwarf cousins, choosing instead to live in hunting bands with ever shifting memberships. Wild dwarves are dark-skinned, short and stout, with dark brown eyes. Their heavenly tattooed bodies are covered with grease to ward off insects. This dwarven subrace was little-known except by those familiar with the jungles of South Faerûn. The jungle dwarves were smaller than most other dwarves but sturdy and well-muscled. Over millennia in the hot jungles, they had developed a strong resistance to heat and disease. They wore very little, if any, clothing, and greased their tattoo-covered dark skin to keep away insects and make themselves slippery. Both males and females could grow beards, and their beards and woven hair provided satisfactory covering for their otherwise naked bodies. They often plastered themselves, skin and hair, with dried mud, which served as a surprisingly effective armor. For adornment, they carved earrings, bracelets and necklaces out of bone. 
@@ -391,12 +381,11 @@ Racial Abilities:
 Special: Wild dwarves are small creatures and as such they can never use the following Large weapons: bastard sword, dire mace, two-bladed sword, double axe, greataxe, greatsword, halberd, heavy flail, quarterstaff, scythe and spear.
 
 ```
-
-</n>
+<br>
 
 > ## Race: Elf
 -------------------------------------------
->> ###	Avariel
+ >> ###	Avariel
 -------------------------------------------
 
 The Avariel, also known as winged elves (Aril-Tel'Quessir), are very rare since they have been hunted nearly to extinction by various dragons. The avariel are the most reclusive and least numerous of the elven subraces. This elusiveness, along with their natural beauty, has instilled within them condescension and pity for their land-bound kin. They are, by nature, free spirits who possess and irrepressible zest for life. Avariel remain in any number in only one place—the Aerie of the Snow Eagles, a secluded mountain home in the north. 
@@ -425,10 +414,8 @@ Special Abilities:
 - Dive: +2 attack while suffering -2 to armor class. A successful hit does double damage.
 ```
 
-</n>
-
 -------------------------------------------
->> ###	Drow
+ >> ###	Drow
 -------------------------------------------
 
 Descended from the original dark-skinned subrace called the Illythiiri, the drow also known as dark elves or night elves, were cursed into their present appearance by the good elven deities for following the goddess Lolth down the path to evil and corruption. Living in the Underdark, they built a matriarchal society based on power and deceit. They earned their reputation as evil people, with all justification, though some members with more neutral disposition do exist, as do an even smaller number of actually good members. On the surface, the drow were sometimes referred to as "The Ones Who Went Below". 
@@ -439,12 +426,11 @@ Drow females tend to be bigger and stronger than males. Drow society is theocrat
 Drow Ability Adjustments: 
 +2 Dex, -2 Con, +2 Int, +2 Cha.
 
-Gender: Female.
+Gender: Male or Female.
 Creature Size: Medium.
-Favored Class (Cleric): A multiclass female drows cleric class does not count when determining whether she suffers an XP penalty for multiclassing.
+Favored Class (Males-Wizard or Females-Cleric): A multiclass female drows cleric class does not count when determining whether she suffers an XP penalty for multiclassing.
 
 Racial Abilities:
-- Light Sensitivity: At Dawn or Dusk(-1) and during the Daytime(-2) you receive a penalty to attack rolls, saves and skills when the weather is clear and the sun is bright.
 - Darkvision: Drow are able to see in the dark.
 - Spell Resistance: Drow have an innate spell resistance of 11 + 1 per level.
 - Sleeplessness: Immune to spells and effects of the 'Sleep' subtype.
@@ -461,10 +447,8 @@ Special Abilities:
 - Faerie Fire, 1/Day.
 ```
 
-</n>
-
 -------------------------------------------
->> ###	Gray Elf
+ >> ###	Gray Elf
 -------------------------------------------
 
 Taller and grander in physical appearance than others of their race, gray elves have a reputation for being aloof and arrogant (even by elven standards). They have either silver hair and amber eyes or pale golden hair and violet eyes. They prefer clothing of white, silver, yellow, or gold, with cloaks of deep blue or purple.
@@ -490,10 +474,8 @@ Racial Abilities:
 Special Abilities:
 ```
 
-</n>
-
 -------------------------------------------
->> ###	Wood Elf
+ >> ###	Wood Elf
 -------------------------------------------
 
 The wood elves do not view their homelands as a land apart. They understand better than their kindred that, for better or for worse, their fates are bound up with the fates of the humans, dwarves and halflings of the land. Also known as copper or sylvan elves, Wood Elves have coppery skin tinged with green, and brown, green or hazel eyes. Hair is usually brown or black, occasionally blond or coppery-red. They are as tall as most other elves but are often more heavily built.
@@ -516,12 +498,11 @@ Racial Abilities:
 - Skill Affinity (Search): +2 racial bonus to Search checks.
 - Skill Affinity (Spot): +2 racial bonus to Spot checks.
 ```
-
-</n>
+<br>
 
 > ## Race: Extraplanar
 -------------------------------------------
->> ###	Githyanki
+ >> ###	Githyanki
 -------------------------------------------
 
 Githyanki are tall, gaunt humanoids from an ancient line of being from the Astral Plane. Built roughly like humans, they are elaborate dressers and have a passion for fine weapons. The gith empire arose from slave rebellion against their master mind flayers. Once free, the gith split into two distinct races - the githyanki and githzerai. The githyanki live within massive fortresses adrift in the Astral Plane and have been known to form alliances with Red Dragons. 
@@ -549,10 +530,8 @@ Special Abilities:
 - Daze, 3/day.
 ```
 
-</n>
-
 -------------------------------------------
->> ###	Githzerai
+ >> ###	Githzerai
 -------------------------------------------
 
 Githzerai are tall, thin humanoids with sharp features and somber, yellow eyes. They are typically hard-hearted creatures, making their homes in hidden monasteries on the plane of Limbo. The gith empire arose from slave rebellion against their master mind flayers. Once free, the gith split into two distinct races - the githyanki and githzerai. The githzerai's imprisonment at the hands of the illithids formed the foundation or their monastic lifestyle. Their fortress of perfect order provides a sharp contrast to the perpetual chaos that exists on their native plane.
@@ -580,10 +559,8 @@ Special Abilities: (The DC is Charisma-based.)
 - Daze, 3/day.
 ```
 
-</n>
-
 -------------------------------------------
->> ###	Nathri
+ >> ###	Nathri
 -------------------------------------------
 
 The nathri are a crude and savage race native to the ethereal plane, living in hunting packs that hunt intruders to their realm.  Rumors say they sprung from the deep ethereal itself.  Physically they are small, standing around 4' tall, with green skin and dark unruly hair.  They have wide faces with flat noses and long pointed ears.  The only clothing they wear is that scavenged from their victims, with many pouches and bags for their few possessions.
@@ -611,19 +588,18 @@ Special: Nathri are small creatures and as such they can never use the following
 
 Packages: Nathri characters should only choose the default package for their class, as the other packages may give the nathri weapons they cannot use.
 ```
-
-</n>
+<br>
 
 > ## Race: Fey
 -------------------------------------------
->> ###	Grigs
+ >> ###	Grigs
 -------------------------------------------
 
 Grigs are a race of mischievous and lighthearted sprites.  They have no fear of larger creatures and like to pull minor pranks on them. They are also fierce by sprite standards, ready to fight back with dagger when needed.  These small creatures are only 1'6" tall on average, and boast light blue skin, forest green hair, and brown hairy legs. They typically wear brightly colored tunics or vests, with tiny gems for buttons.
 
 ```
 Grig Ability Adjustments: 
-Dex +8, Con +2, Wis +2, Cha +4, Str -6.
+Str -6, Dex +8, Con +2, Wis +2, Cha +4.
 
 Gender: .
 Creature Size: Tiny.
@@ -649,10 +625,8 @@ Special: Grigs are small creatures and as such they can never use the following 
 Packages: Grig characters should only choose the default package for their class, as the other packages may give the grig weapons they cannot use.
 ```
 
-</n>
-
 -------------------------------------------
->> ###	Nixie
+ >> ###	Nixie
 -------------------------------------------
 
 Nixies are aquatic sprites who dwell in and protect pristine ponds and lakes.  They are not bound to the water though, and can survive on land indefinitely.  They are more reclusive than most fey and treat intruders to their territory with hostility and suspicion.  Physically they resemble slim and comely humanoids, with lightly scaled, pale green skin and dark green hair.  They stand about 4' tall, and typically wear clothes made of seaweed.
@@ -681,13 +655,11 @@ Special Abilities:
 - Charm Person, 3/day.
 ```
 
-</n>
-
 -------------------------------------------
->> ###	Nymph
+ >> ###	Nymph
 -------------------------------------------
 
-Nymphs are nature's embodiment of physical beauty, and are the guardians of the sacred places of the wild.  They hate evil, and take a dim view on those who despoil nature.  Those who respect the wilds however are often shown kindness, but a nymph's demeanor is mercurial and could change at a moment's notice.  They are most friendly towards elves, half-elves, and druids, knowing them for friends of nature.  Physically nymphs are about the size and weight of a female elf, and are always female themselves. They are so unbearably lovely they can blind onlookers if the nymph does not take precautions, and the glance of an angry nymph can stun almost any creature.
+Nymphs are nature's embodiment of physical beauty, and are the guardians of the sacred places of the wild. They hate evil, and take a dim view on those who despoil nature. Those who respect the wilds however are often shown kindness, but a nymph's demeanor is mercurial and could change at a moment's notice. They are most friendly towards elves, half-elves, and druids, knowing them for friends of nature.  Physically nymphs are about the size and weight of a female elf, and are always female themselves. They are so unbearably lovely they can blind onlookers if the nymph does not take precautions, and the glance of an angry nymph can stun almost any creature.
 
 ```
 Nymph Ability Adjustments: 
@@ -709,10 +681,8 @@ Special Abilities:
 - Dimension Door, 1/day.
 ```
 
-</n>
-
 -------------------------------------------
->> ###	Pixie
+ >> ###	Pixie
 -------------------------------------------
 
 Pixies are pranksters and greatly enjoy leading travelers astray, but some break out of this simple mentality and try to learn more about their world, seek great treasures, or avenge a particular insult to themselves, their people, or their homeland. They are equally known, however, for being roused to surprising ire when dealing with evil creatures. The normally carefree pixies ferociously attack evil creatures and unwanted intruders. They are naturally adept with magic, with a high spell resistance and an affinity for spell casting. Being mischievous, they are particularly drawn to illusionary spells and can, in fact, cast invisibility on themselves with no specific magical training. They take full advantage of their abilities to harass and drive away opponents. Legend claims that pixies die only through injury or disease.
@@ -722,14 +692,14 @@ Pixie Ability Adjustments:
 +8 Dex, +2 Int, +2 Cha, -4 Str, -4 Wis.
 
 Gender: Female.
-Creature Size: Tiny.
+Creature Size: Small.
 Favored Class (Sorcerer): A multiclass pixie's sorcerer class does not count when determining whether she suffers an XP penalty for multiclassing.
 
 Racial Abilities:
-- Tiny Stature:
-  +2 size bonus to attack rolls.
-  +2 size bonus to AC.
-  +8 size bonus to Hide checks.
+- Small Stature:
+  +1 size bonus to attack rolls.
+  +1 size bonus to AC.
+  +4 size bonus to Hide checks.
 - Darkvision: A pixie can see in the dark.
 - Spell Resistance: Innate 15 + 1 per Character Level.
 - Damage Reduction: Innate +1 soak 10 damage.
@@ -752,10 +722,8 @@ Special: Pixies are tiny creatures and as such they can never use the following 
 Packages: Pixie characters should only choose the default package for their class, as the other packages may give the pixie weapons they cannot use.
 ```
 
-</n>
-
 -------------------------------------------
->> ###	Satyr
+ >> ###	Satyr
 -------------------------------------------
 
 Satyrs, also called fauns, are fey creatures that delight in singing, dancing, feasting, and debauchery. Satyrs are a hedonistic race of creatures that frolic in the wilds. They love fine food, strong drink, and passionate romance. They are more likely to be found carrying a bottle of wine or a musical instrument than a weapon, but they are more than a little mischievous and sometimes seek fun at the expense of others. Physically about the size of a half-elf, they appear to be men with sylvan features from the waist up and possess goat legs from the waist down. Satyrs have a reputation for being rakes and smooth-talkers. They have a habit of leaving pregnancies wherever they travel. The children from these unions are spirited away by their fathers soon after birth. Satyrs hail from the Feywild but travel to the world to sate their curiosity. Every new experience fills a satyr with a sense of wonder, and constantly seeking out the next big thing can get one into trouble.
@@ -764,7 +732,8 @@ Satyrs live in small clans no more than two dozen strong, and rarely are more th
 
 ```
 Satyr Ability Adjustments: 
--2 Str, +2 Dex, -2 Wis, +4 Cha. -=- ORIG: +2 Dex, +2 Con, +2 Int, +2 Wis, +2 Cha
+-2 Str, +2 Dex, -2 Wis, +4 Cha. 
+-=- ORIG: +2 Dex, +2 Con, +2 Int, +2 Wis, +2 Cha
 
 Gender: Male.
 Creature Size: Medium.
@@ -782,12 +751,11 @@ Racial Abilities:
 - Improved Skill Affinity (Perform): +4 racial bonus to perform checks.
 - Improved Skill Affinity (Spot): +4 racial bonus to spot checks.
 ```
-
-</n>
+<br>
 
 > ## Race: Giant
 -------------------------------------------
->> ###	Half-Giant
+ >> ###	Half-Giant
 -------------------------------------------
 
 A cross between humans and giants, this race was bred into existence by the Athasian dragon-sorcerer-kings wanting a race of warriors and laborers.  A few however managed to escape their slavery, fleeing into the Tablelands and forge a new life for themselves.  Physically they stand about 11' 6" tall, sometimes being mistaken for a well-groomed Hill Giant.  They tend to be friendly, kind, and eager to please, but as bit slow of wit. Overall, however, they are some of the most powerful warriors on Athas.
@@ -813,10 +781,8 @@ Racial Abilities:
 Special: Giants are large creatures and as such they can use Large weapons with a shield, such as the greataxe, greatsword, halberd, and scythe.
 ```
 
-</n>
-
 -------------------------------------------
->> ###	Hill Giant
+ >> ###	Hill Giant
 -------------------------------------------
 
 Giants are humanoid creatures, usually of great strength and size. Most giants have vision equivalent to that of a human, though some have the capacity to see well in low light or total darkness as well. Most giants have superior senses to most humans.
@@ -824,7 +790,8 @@ Hill giants are giants of low intelligence that live in hilly areas. They speak 
 
 ```
 Hill Giant Ability Adjustments: 
-+6 Str, +2 Con, -2 Int, -2 Wis, -2 Cha. -=- ORIG: +14 Str, –2 Dex, +8 Con, –4 Int, –4 Cha
++6 Str, +2 Con, -2 Int, -2 Wis, -2 Cha. 
+-=- ORIG: +14 Str, –2 Dex, +8 Con, –4 Int, –4 Cha
 
 Gender: Male.
 Creature Size: Large.
@@ -845,10 +812,8 @@ Special Abilities:
 Special: Giants are large creatures and as such they can use Large weapons with a shield, such as the greataxe, greatsword, halberd, and scythe.
 ```
 
-</n>
-
 -------------------------------------------
->> ###	Fire Giant
+ >> ###	Fire Giant
 -------------------------------------------
 
 Giants are humanoid creatures, usually of great strength and size. Most giants have vision equivalent to that of a human, though some have the capacity to see well in low light or total darkness as well.
@@ -875,10 +840,8 @@ Racial Abilities:
 Special: Giants are large creatures and as such they can use Large weapons with a shield, such as the greataxe, greatsword, halberd, and scythe.
 ```
 
-</n>
-
 -------------------------------------------
->> ###	Frost Giant
+ >> ###	Frost Giant
 -------------------------------------------
 
 Giants are humanoid creatures, usually of great strength and size. Most giants have vision equivalent to that of a human, though some have the capacity to see well in low light or total darkness as well. 
@@ -905,10 +868,8 @@ Racial Abilities:
 Special: Giants are large creatures and as such they can use Large weapons with a shield, such as the greataxe, greatsword, halberd, and scythe.
 ```
 
-</n>
-
 -------------------------------------------
->> ###	Stone Giant
+ >> ###	Stone Giant
 -------------------------------------------
 
 Giants are humanoid creatures, usually of great strength and size. Most giants have vision equivalent to that of a human, though some have the capacity to see well in low light or total darkness as well. Most giants have superior senses to most humans.
@@ -917,7 +878,8 @@ Stone giants preferred temperate mountain ranges as their habitat. Stone giants 
 
 ```
 Stone Giant Ability Adjustments: 
-+8 Str, +4 Con, -2 Int, -4 Wis, -4 Cha. -=- ORIG: +16 Str, +4 Dex, +8 Con, +2 Wis
++8 Str, +4 Con, -2 Int, -4 Wis, -4 Cha. 
+-=- ORIG: +16 Str, +4 Dex, +8 Con, +2 Wis
 
 Gender: Male.
 Creature Size: Large.
@@ -936,10 +898,8 @@ Racial Abilities:
 Special: Giants are large creatures and as such they can use Large weapons with a shield, such as the greataxe, greatsword, halberd, and scythe.
 ```
 
-</n>
-
 -------------------------------------------
->> ###	Storm Giant
+ >> ###	Storm Giant
 -------------------------------------------
 
 Giants are humanoid creatures, usually of great strength and size. Most giants have vision equivalent to that of a human, though some have the capacity to see well in low light or total darkness as well. Storm giants are extremely intelligent giants who live on cloud islands. Their vision was adapted to underwater conditions, where they saw equally as well as they do in the air. They speak Jotunuvar and Jotun. They tend to wear fine tunics and belted sandals. There were two ethnicities of storm giants; most had pale, light green skin and dark green hair and eyes, but a small number had violet skin, dark blue hair, and silver eyes. The head of a storm giant ordning was called a "paramount". In storm giant society, any act of mercy or charity towards a sentient being was seen as good.
@@ -965,10 +925,8 @@ Racial Abilities:
 Special: Giants are large creatures and as such they can use Large weapons with a shield, such as the greataxe, greatsword, halberd, and scythe.
 ```
 
-</n>
-
 -------------------------------------------
->> ###	Half-Ogre
+ >> ###	Half-Ogre
 -------------------------------------------
 
 Half-Ogres are the product of human and ogre crosses. They are generally slow to think but quick to anger. Half-ogres are exceptionally strong and large, yet enjoy simple pleasures such as feasting, drinking, boasting, wrestling, drumming and wild dancing. A half-ogre skin color ranges from dull yellow to dull brown. Their thick hides sport patches of dark, warty dumps and they generally have dark hair.
@@ -992,10 +950,8 @@ Racial Abilities:
 Special: Half-Ogres are large creatures and as such they can use Large weapons one-handed with a shield, such as the greataxe, greatsword, halberd, and scythe.
 ```
 
-</n>
-
 -------------------------------------------
->> ###	Ogre
+ >> ###	Ogre
 -------------------------------------------
 
 Ogres are rapacious, bestial giants. They are closely related to trolls, and are distantly related to the various races of giants. The "runts" of the giant litter, they possess little more than feral instincts and brute strength, and they revel in the abuse of things smaller then themselves like cruel children. Ogres are quite materialistic, and are apt to work as mercenaries for treasure -- especially anything shiny. 
@@ -1004,7 +960,8 @@ Ogre lairs are simple camps, where they keep their most precious belongings. Thi
 
 ```
 Ogre Ability Adjustments:
-+6 Str, +4 Con, -2 Dex, -4 Int, -4 Cha. -=- ORIG: +10 Str, −2 Dex, +4 Con, −4 Int, −4 Cha
++6 Str, +4 Con, -2 Dex, -4 Int, -4 Cha. 
+-=- ORIG: +10 Str, −2 Dex, +4 Con, −4 Int, −4 Cha
 
 Gender: Male.
 Creature Size: Large.
@@ -1022,10 +979,8 @@ Racial Abilities:
 Special: Ogres are large creatures and as such they can use Large weapons one-handed with a shield, such as the greataxe, greatsword, halberd, and scythe.
 ```
 
-</n>
-
 -------------------------------------------
->> ###	Troll
+ >> ###	Troll
 -------------------------------------------
 
 Trolls are a ravenous, predatory species of giant-kin found throughout almost all the regions and types of climates, from arctic wastes to tropical jungles, and come in several sub-species. They are uncivilized, monstrous creatures with voracious appetites that roam from one area to the next feeding upon whatever they can. Their lack of fear makes them excellent fighters, launching into combat without hesitation. Known for their ravenous appetites, trolls will often establish lairs near settlements in order to hunt the creatures that make their dwelling there.
@@ -1056,12 +1011,11 @@ Racial Abilities:
 
 Special: Trolls are large creatures and as such they can use Large weapons one-handed with a shield, such as the greataxe, greatsword, halberd, and scythe.
 ```
-
-</n>
+<br>
 
 > ## Race: Gnoll
 -------------------------------------------
->> ###	Flind
+ >> ###	Flind
 -------------------------------------------
 
 Flinds are hyena-headed humanoids similar to gnolls. Most have dirty yellow or reddish fur and grayish skin. Flinds are a bit shorter and broader, standing roughly 7 feet tall and typically weighing 300-350 pounds.  They are clever tacticians and have no qualms about sacrificing their "cousins" in battle.
@@ -1078,10 +1032,8 @@ Racial Abilities:
 - Darkvision: Flinds are able to see in the dark.
 ```
 
-</n>
-
 -------------------------------------------
->> ###	Gnoll
+ >> ###	Gnoll
 -------------------------------------------
 
 Gnolls are hyena-headed, evil humanoids that wander in loose tribes. Most gnolls have dirty yellow or reddish-brown fur. A gnoll is a nocturnal carnivore, preferring intelligent creatures for food because they scream more. A gnoll is about 7-1/2 feet tall and weighs 300 pounds.
@@ -1100,12 +1052,11 @@ Racial Abilities:
 - +1 natural armor bonus.
 - Weapon and Armor Proficiency: A gnoll is automatically proficient with simple weapons, the battleaxe, the shortbow, light armor, and shields.
 ```
-
-</n>
+<br>
 
 > ## Race: Gnome
 -------------------------------------------
->> ###	Svirfneblin
+ >> ###	Svirfneblin
 -------------------------------------------
 
 Hidden in the depths of the Underdark live the svirfneblin, or deep gnomes. Reclusive, suspicious, and resentful of intrusion into their cavern homes, the deep gnomes share little of the humor or openness of their surface cousins. The deep gnomes may be the world's stealthiest and most elusive folk. Centuries upon centuries of surviving the deadly perils of the Underdark have bred in this race an amazing gift for avoiding attention.
@@ -1113,7 +1064,7 @@ Hidden in the depths of the Underdark live the svirfneblin, or deep gnomes. Recl
 Svirfneblin are gnarled and callused folk with little fat on their wiry bodies. Their skin is the color of the rocks amongst which they live, almost as if they sprang from stone themselves. They have dark gray eyes tending towards black. Their hair is of a similar color, although it's only seen on the women, as the men are entirely bald and beardless.
 
 ```
-Svirfneblin (Deep Gnome) Ability Adjustments: 
+Svirfneblin Ability Adjustments: 
 +2 Dex, +2 Wis, -2 Str, -4 Cha.
 
 Gender: Male or Female.
@@ -1146,12 +1097,11 @@ Special: Svirfneblin are small creatures and as such they can never use the foll
 
 Packages: Svirfneblin characters should only choose the default package for their class, as the other packages may give the svirfneblin weapons they cannot use.
 ```
-
-</n>
+<br>
 
 > ## Race: Goblinoid
 -------------------------------------------
->> ###	Bugbear
+ >> ###	Bugbear
 -------------------------------------------
 
 Bugbears are the biggest and the strongest of the goblinoid races, and are more aggressive than their smaller relatives. They survive primarily by hunting weaker creatures. Bugbears are often found in the company of other goblinoids, particularly goblins, since tribes made up mostly of hobgoblins and bugbears tend to be wiped out quickly by other races as a precaution. Some bugbears also operate independently, though tribes ruled by hobgoblins are better organized and less savage. This is in part because bugbears have little patience for diplomacy or negotiation, preferring violent solutions to conflicts unless obviously overpowered. In general, bugbears live a life based around survival and become rogues, though many also make excellent barbarians. Although not related to bears, they have hide and claws that resemble those of its namesake. Bugbears are muscular and stand 7 feet tall. They prefer to dwell in temperate, mountainous regions, living in small tribal units.
@@ -1162,7 +1112,7 @@ Bugbears have their own pantheon, led by Hruggek. Bugbears often decapitate thei
 
 ```
 Bugbear Ability Adjustments: 
-+4 Str, +2 Dex, +2 Con, -4 Cha. ORIG: +4 Str, +2 Dex, +2 Con, –2 Cha
++4 Str, +2 Dex, +2 Con, –2 Cha. 
 
 Gender: Male.
 Creature Size: Medium.
@@ -1174,10 +1124,8 @@ Racial Abilities:
 - Skill Affinity (Move Silently): +4 racial bonus to Move Silently checks.
 ```
 
-</n>
-
 -------------------------------------------
->> ###	Goblin
+ >> ###	Goblin
 -------------------------------------------
 
 A goblin stands 3 to 3-1/2 feet tall and weigh 40 to 45 pounds. Its eyes are usually dull and glazed, varying in color from red to yellow. A goblin’s skin color ranges from yellow through any shade of orange to a deep red; usually all members of a single tribe are about the same color. Goblins wear clothing of dark leather, tending toward drab, soiled-looking colors.
@@ -1197,12 +1145,11 @@ Racial Abilities:
 
 Special Abilities:
 ```
-
-</n>
+<br>
 
 > ## Race: Halfling
 -------------------------------------------
->> ###	Tallfellow Halfling
+ >> ###	Tallfellow Halfling
 -------------------------------------------
 
 Tallfellow halflings are slightly bigger than their lightfoot cousins. They stand more than half as high as humans, and have athletic builds, fair skin and fair hair. Tallfellows are somewhat rare among halfling folk, generally preferring the company of elves where they are known to exist. They are less athletic than their kin, despite their builds, and share some of the traits of their elf companions.
@@ -1232,18 +1179,18 @@ Special: Tallfellow Halflings are small creatures and as such they can never use
 
 Packages: Tallfellow Halfling characters should only choose the default package for their class, as the other packages may give the tallfellow halfling weapons they cannot use.
 ```
-
-</n>
+<br>
 
 > ## Race: Lycanthorpe
 -------------------------------------------
->> ###	Werewolf
+ >> ###	Werewolf
 -------------------------------------------
 
 
 ```
 Werewolf Ability Adjustments: 
-+4 Str, +2 Dex, +2 Con.  -=- ORIG: Str +2, Dex +4, Con +4
++4 Str, +2 Dex, +2 Con.  
+-=- ORIG: Str +2, Dex +4, Con +4
 
 Gender: Male or Female.
 Creature Size: Medium.
@@ -1267,12 +1214,11 @@ Racial Abilities:
 Special Abilities:
 - Humanoid Form, At-Will: You may become a Human at-will. 
 ```
-
-</n>
+<br>
 
 > ## Race: Monstrous
 -------------------------------------------
->> ###	Centaur
+ >> ###	Centaur
 -------------------------------------------
 
 A centaur is as big as a heavy horse, but much taller and slightly heavier. A centaur is about 7 feet tall and weighs about 2,100 pounds.
@@ -1291,21 +1237,17 @@ Racial Abilities:
   -1 size penalty on attack rolls.
   +4 size bonus on special attack (bull rushes, grapples, overruns, and trips) checks.
   -4 size penalty on Hide checks.
-
 - Darkvision
-- Racial Skills: Its class skills are Listen, Move Silently, Spot, and Survival.
-- Bonus Feats: two feats.
+- 2 Bonus Feats.
 - +3 natural armor bonus.
-- Natural Weapons: 2 hooves (1d6).
 - Weapon Proficiency: A centaur is automatically proficient with all simple weapons, the longsword, and the longbow (including the composite longbow).
 
 Special Abilities:
+- Natural Weapons: 2 hooves (1d6).
 ```
 
-</n>
-
 -------------------------------------------
->> ###	Doppleganger
+ >> ###	Doppleganger
 -------------------------------------------
 
 Doppelgangers are monstrous humanoids, infamous for their shapeshifting abilities that allow them to mimic almost any humanoid creature. They are lazy but cunning creatures, who kill or dispose of people then assume their place. While not actually evil, doppelgangers are extremely self-centered and liable to look down on their victims. They are believed to be an artificial race, created by the Creator Race known as the batrachi. They have a fondness for working with the magically inclined, mainly being used as assassins or in elaborate plots to usurp power.
@@ -1314,7 +1256,8 @@ Doppelgangers are feared for their ability to assume the form of any humanoid cr
 
 ```
 Doppleganger Ability Adjustments: 
-+2 Int, +6 Wis, -2 Con, -2 Cha. -=- ORIG: +2 Str, +2 Dex, +2 Con, +2 Int, +4 Wis, +2 Cha
++2 Str, +2 Dex, +2 Con, +2 Int, +4 Wis, +2 Cha 
+-=- ORIG: +2 Str, +2 Dex, +2 Con, +2 Int, +4 Wis, +2 Cha
 
 Gender: Male.
 Creature Size: Medium.
@@ -1324,17 +1267,15 @@ Racial Abilities:
 - Darkvision: Dopplegangers are able to see in the dark.
 - Immunity: Sleep.
 - Immunity: Charm.
-- Hardened Hide: +4 racial bonus to Natural Armor.
+- Hardened Hide: +4 Natural Armor.
 - Skill Affinity (Bluff): +4 racial bonus to Bluff checks.
 
 Special Abilities:
 - Change Shape (Humanoid): A doppelganger can assume the shape of any Small or Medium humanoid. A doppelganger can remain in its humanoid form until it chooses to assume a new one. A change in form cannot be dispelled, but a doppelganger reverts to its natural form when killed. A true seeing spell or ability reveals its natural form.
 ```
 
-</n>
-
 -------------------------------------------
->> ###	Gargoyle
+ >> ###	Gargoyle
 -------------------------------------------
 
 Gargoyles often appear to be winged stone statues. They can perch indefinitely without moving and use this disguise to surprise their foes. They require no food, water, or air, but often eat their fallen foes out of fondness for inflicting pain.
@@ -1342,7 +1283,6 @@ Gargoyles often appear to be winged stone statues. They can perch indefinitely w
 ```
 Gargoyle Ability Adjustments:
 +4 Str, +4 Dex, +8 Con, –4 Int, –4 Cha.
-Monstrous Humanoid (Earth)
 
 Gender: .
 Creature Size: Medium.
@@ -1351,19 +1291,18 @@ Favored Class (Fighter): A multiclass gargoyles's fighter class does not count w
 Racial Abilities:
 - Darkvision
 - Racial Hit Dice: A gargoyle begins with four levels of monstrous humanoid, which provide 4d8 Hit Dice, a base attack bonus of +4, and base saving throw bonuses of Fort +1, Ref +4, and Will +4.
-- Racial Skills: A gargoyle has a +2 racial bonus on Hide, Listen, and Spot checks, and an additional +8 bonus on Hide checks when it is concealed against a background of stone.
-- Racial Feats: A gargoyle’s monstrous humanoid levels give it two feats.
+- Racial Skills: +2 racial bonus on Hide, Listen, and Spot checks, and an additional +8 bonus on Hide checks when it is concealed in an area made of stone.
+- 2 Bonus Feats.
 - +4 natural armor bonus.
-- Damage Reduction (Su): 10/magic.
-- Freeze (Ex): A gargoyle can hold itself so still it appears to be a statue. An observer must succeed on a DC 20 Spot check to notice the gargoyle is really alive.
+- Damage Reduction (Su): +1 Soak 10.
+
 
 Special Abilities:
+- Freeze (Ex): A gargoyle can hold itself so still it appears to be a statue. An observer must succeed on a DC 20 Spot check to notice the gargoyle is really alive.
 ```
 
-</n>
-
 -------------------------------------------
->> ###	Minotaur
+ >> ###	Minotaur
 -------------------------------------------
 
 Minotaurs are strong, fiercely territorial creatures often found in vast underground labyrinths. Minotaurs are evil giant muscular humanoids with fur-covered bodies and bull-like heads. It was once believed that all minotaurs were male, actually cursed humans that had been altered by the gods or a demon lord, to become a minotaur. That legend proved false as female minotaurs became more prevalent over the years.
@@ -1372,7 +1311,8 @@ Minotaurs are carnivores, but prefer the taste of human flesh. They are bipedal,
 
 ```
 Minotaur Ability Adjustments:
-+6 Str, +2 Con, -4 Int, -2 Cha. -=- ORIG: +8 Strength, +4 Constitution, −4 Intelligence, −2 Charisma
++8 Str, +4 Con, −4 Int, −2 Cha. 
+-=- ORIG: +8 Str, +4 Con, −4 Int, −2 Cha
 
 Gender: Male.
 Creature Size: Large.
@@ -1397,10 +1337,8 @@ Special Abilities:
 Special: Minotaurs are large creatures and as such they can use Large weapons with a shield, such as the greataxe, greatsword, halberd, and scythe.
 ```
 
-</n>
-
 -------------------------------------------
->> ###	Yuan-ti
+ >> ###	Yuan-ti
 -------------------------------------------
 
 The Yuan-ti are descended from humans whose bloodlines have been mixed and mingled with those of snakes. Their evilness, cunning, and ruthlessness are legendary, as is their ability to ally with any race as the situation suits. In Yuan-ti society, Purebloods comprise the nobility while Abominations are the fighting force. Yuan-ti constantly scheme to advance their own dark agendas. They are calculating and suave enough to form alliances with other creatures, usually also evil, but they always put their own interests first. Because of their intelligence, yuan-ti purebloods are able to organize themselves and fight with skill comparable to that of any race. They plan elaborate traps and utilize their surroundings superbly in combat, preferring ambushes to direct confrontation. They prefer ranged attacks and spells to melee and will sacrifice the least desirable members of the community in hand-to-hand combat.
@@ -1433,8 +1371,7 @@ Special Abilities:
 - Darkness, 1 Use/Day.
 - Entangle, 1 Use/Day.
 ```
-
-</n>
+<br>
 
 > ## Race: Orc
 -------------------------------------------
@@ -1460,8 +1397,6 @@ Racial Abilities:
 - Skill Affinity (Craft Weapon): +2 racial bonus to Craft Weapon checks.
 ```
 
-</n>
-
 -------------------------------------------
 >> ###	Scro
 -------------------------------------------
@@ -1481,8 +1416,7 @@ Racial Abilities:
 - Light Armor Proficiency. 
 - Simple Weapon Proficiency.
 ```
-
-</n>
+<br>
 
 > ## Race: Outsider
 -------------------------------------------
@@ -1495,22 +1429,19 @@ They are similar to most dwarves in height and stature and their skin is a reddi
 
 ```
 Azer Ability Adjustments: 
-+4 Str, -2 Dex, +2 Con, -2 Cha.  -=- ORIG: +2 Str, +2 Dex, +2 Con, +2 Int, +2 Wis, –2 Cha
++2 Str, +2 Dex, +2 Con, +2 Int, +2 Wis, -2 Cha. 
 
 Gender: Male or Female.
 Creature Size: Medium.
 Favored Class (Fighter): A multiclass azer's fighter class does not count when determining whether he suffers an XP penalty for multiclassing.
 
 Racial Abilities:
-- Light Sensitivity: At Dawn or Dusk(-1) and during the Daytime(-2) you receive a penalty to attack rolls, saves and skills when the weather is clear and the sun is bright.
 - Darkvision: Azer are able to see in the dark.
 - Spell Resistance: 13 + 1 per Character Level.
 - Energy Immunity (Fire): Azer are immune to the effects of fire.
 - Energy Vulnerability (Cold): Azer take increased damage(50%) from cold.
 - Heat: An azer’s body is so intensely hot that its unarmed attacks and metallic weapons deal an extra 1 point of fire damage on a successful hit.
 ```
-
-</n>
 
 -------------------------------------------
 >> ###	Rakshasa
@@ -1537,8 +1468,6 @@ Racial Abilities:
 Special Abilities:
 - Disguise (Humanoid), At-Will: A rakshasa can assume any humanoid form, or revert to its own form, as a standard action. A rakshasa remains in one form until it chooses to assume a new one. A change in form cannot be dispelled, but the rakshasa reverts to its natural form when killed.
 ```
-
-</n>
 
 -------------------------------------------
 >> ###	Naztharune Rakshasa
@@ -1570,8 +1499,6 @@ Special Abilities:
 - Shadow Jump(Dimension Door, 20' range), 1/day.
 ```
 
-</n>
-
 -------------------------------------------
 >> ###	Zakya Rakshasa
 -------------------------------------------
@@ -1598,8 +1525,7 @@ Special Abilities:
 - True Strike, 3/day.
 - Vampiric Touch, 3/day.
 ```
-
-</n>
+<br>
 
 > ## Race: Planetouched
 -------------------------------------------
@@ -1628,8 +1554,6 @@ Special Abilities:
 - Light, 1/Day
 ```
 
-</n>
-
 -------------------------------------------
 >> ###	Chaond
 -------------------------------------------
@@ -1651,8 +1575,6 @@ Racial Abilities:
 - Resist Energy (Sonic): 5/-.
 - Skill Affinity (Tumble): +2 racial bonus to Tumble checks.
 ```
-
-</n>
 
 -------------------------------------------
 >> ###	Fey'ri
@@ -1690,8 +1612,6 @@ Special Abilities: (Caster level equal to the characters level. The DC is Charis
 - Enervation (): 1/day.
 ```
 
-</n>
-
 -------------------------------------------
 >> ###	Air Genasi
 -------------------------------------------
@@ -1718,8 +1638,6 @@ Racial Abilities:
 - Arc: An Air Genasi's body is infused with its native element. Its unarmed attacks and metallic weapons deal an extra 1 point of electrical damage.
 ```
 
-</n>
-
 -------------------------------------------
 >> ###	Earth Genasi
 -------------------------------------------
@@ -1745,8 +1663,6 @@ Racial Abilities:
 - Melt: An Earth Genasi's body is infused with its native element. Its unarmed attacks and metallic weapons deal an extra 1 point of acid damage.
 ```
 
-</n>
-
 -------------------------------------------
 >> ###	Fire Genasi
 -------------------------------------------
@@ -1771,8 +1687,6 @@ Racial Abilities:
 - Resist Energy (Fire): 5/-
 - Burn: A Fire Genasi's body is infused with its native element. Its unarmed attacks and metallic weapons deal an extra 1 point of fire damage.
 ```
-
-</n>
 
 -------------------------------------------
 >> ###	Water Genasi
@@ -1801,8 +1715,6 @@ Racial Abilities:
 - Freeze: A Water Genasi's body is infused with its native element. Its unarmed attacks and metallic weapons deal an extra 1 point of cold damage.
 ```
 
-</n>
-
 -------------------------------------------
 >> ###	Tanarukk
 -------------------------------------------
@@ -1823,8 +1735,6 @@ Racial Abilities:
 - Resist Energy (Fire): 10/-.
 - Martial Weapon Proficiency.
 ```
-
-</n>
 
 -------------------------------------------
 >> ###	Tiefling
@@ -1852,8 +1762,6 @@ Special Abilities:
 - Darkness, 1 Use/Day.
 ```
 
-</n>
-
 -------------------------------------------
 >> ###	Tuladhara
 -------------------------------------------
@@ -1879,8 +1787,6 @@ Special Abilities:
 - Magic Circle vs Alignment, 1/day.
 ```
 
-</n>
-
 -------------------------------------------
 >> ###	Zenythri
 -------------------------------------------
@@ -1905,8 +1811,7 @@ Racial Abilities:
 Special Abilities: 
 - True Strike (), 1/day.
 ```
-
-</n>
+<br>
 
 > ## Race: Plant
 -------------------------------------------
@@ -1935,8 +1840,7 @@ Racial Abilities:
 - Resist Energy (Cold): 5/-.
 - Skill Affinity (Hide Forest): +4 racial bonus to Hide when in the forest.
 ```
-
-</n>
+<br>
 
 > ## Race: Reptilian
 -------------------------------------------
@@ -1958,8 +1862,6 @@ Racial Abilities:
 - Natural Armor +2.
 - Shield Proficiency.
 ```
-
-</n>
 
 -------------------------------------------
 >> ###	Khaasta
@@ -1986,8 +1888,6 @@ Racial Abilities:
 - Point-Blank Shot.
 ```
 
-</n>
-
 -------------------------------------------
 >> ###	Kobold
 -------------------------------------------
@@ -2012,8 +1912,6 @@ A kobold’s base land speed is 30 feet.
 
 Special Abilities:
 ```
-
-</n>
 
 -------------------------------------------
 >> ###	Lizardfolk
@@ -2042,8 +1940,6 @@ Racial Abilities:
 Special Abilities:
 ```
 
-</n>
-
 -------------------------------------------
 >> ###	Troglodyte
 -------------------------------------------
@@ -2066,8 +1962,7 @@ Racial Abilities:
 Special Abilities:
 - Stench: Troglodytes carry a repulsive odor which causes harm to those around them.
 ```
-
-</n>
+<br>
 
 > ## Race: Undead
 -------------------------------------------
@@ -2109,8 +2004,6 @@ Special Abilities:
 - Charm Monster, 1 Use/Day
 ```
 
-</n>
-
 -------------------------------------------
 >> ###	Shadow
 -------------------------------------------
@@ -2141,8 +2034,6 @@ Racial Abilities:
 - Energy Vulnerability (Positive): 100%.
 - Turn Resistance +4.
 ```
-
-</n>
 
 -------------------------------------------
 >> ###	Vampire
@@ -2179,8 +2070,6 @@ Special Abilities:
 - Bat Form, At-Will: You may become a small bat at-will. 
 - Gaseous Form, At-Will: You may become a fine mist at-will.
 ```
-
-</n>
 
 -------------------------------------------
 >> ###	Wraith
