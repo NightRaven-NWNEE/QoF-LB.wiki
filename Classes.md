@@ -7,7 +7,7 @@
 
 Custom Base Classes | Custom Prestige Classes | NWN Base Classes | NWN Prestige Classes
 --- | --- | --- | ---
-[Favored Soul]() | [](https://github.com/Aphion/harkdune.github.io/wiki/Classes/) | [Barbarian](https://github.com/Aphion/harkdune.github.io/wiki/Classes/) | [Arcane Archer]()
+[Favored Soul]() | [Arcane Trickster](https://github.com/Aphion/harkdune.github.io/wiki/Classes/) | [Barbarian](https://github.com/Aphion/harkdune.github.io/wiki/Classes/) | [Arcane Archer]()
 [Spirit Shaman](https://github.com/Aphion/harkdune.github.io/wiki/Classes/) | [z2](https://github.com/Aphion/harkdune.github.io/wiki/Classes/) | [Bard](https://github.com/Aphion/harkdune.github.io/wiki/Classes/) | [Assassin]()
 [Swashbuckler]() | [z4](https://github.com/Aphion/harkdune.github.io/wiki/Classes/) | [Cleric](https://github.com/Aphion/harkdune.github.io/wiki/Classes/) | [Blackguard]()
 [Warlock]() | [z6](https://github.com/Aphion/harkdune.github.io/wiki/Classes/) | [Druid](https://github.com/Aphion/harkdune.github.io/wiki/Classes/) | [Champion of Torm]()
